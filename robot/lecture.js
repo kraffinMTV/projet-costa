@@ -9,13 +9,22 @@ export const jsonld = h => [...h.matchAll(/<script[^>]*application\/ld\+json[^>]
 
 export function zone(s) {
   const t = plat(s);
-  for (const [k, re] of [['sanpedro', /san pedro/], ['benahavis', /benahavis/], ['estepona', /estepona|cancelada/], ['marbella', /marbella/], ['mijas', /\bmijas|calahonda|la cala de/], ['fuengirola', /fuengirola|boliches/], ['benalmadena', /benalmadena|arroyo de la miel/], ['torremolinos', /torremolinos|carihuela/], ['malaga', /malaga capital|malaga ciudad|ciudad de malaga|churriana/]]) if (re.test(t)) return k;
+  for (const [k, re] of [['sanpedro', /san pedro/], ['benahavis', /benahavis/], ['estepona', /estepona|cancelada/], ['marbella', /marbella/], ['mijas', /\bmijas|calahonda/], ['fuengirola', /fuengirola|boliches/], ['benalmadena', /benalmadena|arroyo de la miel/], ['torremolinos', /torremolinos|carihuela/], ['malaga', /malaga capital|malaga ciudad|ciudad de malaga|churriana/]]) if (re.test(t)) return k;
   return null;
 }
 const MOTS = { un: 1, una: 1, dos: 2, tres: 3, cuatro: 4, cinco: 5, seis: 6, siete: 7, ocho: 8, nueve: 9, diez: 10, once: 11, doce: 12, trece: 13, catorce: 14, quince: 15 };
 const num = s => MOTS[s] ?? parseInt(s, 10);
 const N = '(\\d{1,2}|' + Object.keys(MOTS).filter(k => k.length > 3).join('|') + '|dos)';
 
+// Quartiers et hameaux rattachés à leur commune.
+const VM = ['velez-malaga', 'Vélez-Málaga'], QUARTIERS = { 'torre-del-mar': VM, benajarafe: VM, 'caleta-de-velez': VM, almayate: VM, chilches: VM, 'torrox-costa': ['torrox', 'Torrox'], 'san-luis-de-sabinillas': ['manilva', 'Manilva'], sabinillas: ['manilva', 'Manilva'], 'la-cala-del-moral': ['rincon-de-la-victoria', 'Rincón de la Victoria'], alora: ['alora', 'Álora'], maro: ['nerja', 'Nerja'] };
+// Ville d'une annonce : une des villes de départ, sinon la commune telle que le site la donne.
+export function lieu(s) {
+  const k = zone(s); if (k) return { zone: k };
+  const nom = decode(String(s)).replace(/^Distrito [^.]*\.\s*/i, '').replace(/\s*[(,/].*$/, '').trim(), cle = plat(nom).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const a = QUARTIERS[cle]; if (a) return { zone: a[0], ville: a[1] };
+  return cle.length > 1 && cle.length < 40 && !/^(malaga|costa-del-sol|andalucia|espana)$/.test(cle) ? { zone: cle, ville: nom } : null;
+}
 export function licence(t) {
   t = plat(t).replace(/licencia de (obras?|primera ocupacion|edificacion|ocupacion|construccion)/g, ' ').replace(/restaurante con licencia/g, ' ');
   if (/licencia[^.;]{0,50}(en tramite|en tramitacion|en proceso|solicitada|pendiente)|(tramitando|en tramite|tramitacion de)[^.;]{0,30}licencia/.test(t)) return 'encours';

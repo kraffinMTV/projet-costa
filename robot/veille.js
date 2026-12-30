@@ -28,15 +28,19 @@ async function telecharger(url) {
 }
 let ancien = { biens: [], sites: {} };
 try { ancien = JSON.parse(await readFile(FICHIER, 'utf8')); } catch {}
+// Les notifications ne concernent que les villes suivies : celles de départ, ou celles envoyées par l'application.
+const demande = (process.env.VILLES || '').split(',').map(x => x.trim().toLowerCase()).filter(x => /^[a-z0-9-]{2,40}$/.test(x)).slice(0, 80);
+const suivies = demande.length ? [...new Set(demande)] : ancien.suivies || Object.keys(ZONES), suivi = b => suivies.includes(b.zone);
 const premier = !ancien.biens.length, avant = new Map(ancien.biens.flatMap(b => [[b.id, b], ...(b.aussi || []).map(x => [x.id, { ...b, ...x, copie: true }])]));
 
-const nomPropre = b => { const u = unites(b), z = ZONES[b.zone][0]; const quoi = b.genre === 'hebergement' ? (b.unites ? 'Appartements touristiques' : 'Hôtel ou hostal') : 'Immeuble'; return `${quoi}${u.n && !u.estime ? `, ${u.n} ${b.unites ? 'logements' : 'chambres'}` : b.m2 ? `, ${b.m2} m²` : ''}, ${z}`; };
+const nomPropre = b => { const u = unites(b), z = b.ville || ZONES[b.zone]?.[0] || b.zone; const quoi = b.genre === 'hebergement' ? (b.unites ? 'Appartements touristiques' : 'Hôtel ou hostal') : 'Immeuble'; return `${quoi}${u.n && !u.estime ? `, ${u.n} ${b.unites ? 'logements' : 'chambres'}` : b.m2 ? `, ${b.m2} m²` : ''}, ${z}`; };
 
 async function site(cle, S) {
   const info = { nom: S.nom, date: jour, vues: 0, retenus: 0, ecartes: {}, erreur: null }, out = [], ec = k => { info.ecartes[k] = (info.ecartes[k] || 0) + 1; };
   try {
-    const L = await S.liste(get), vus = new Set(); info.vues = L.vues ?? L.length;
-    if (!info.vues) throw new Error('aucune annonce lue');
+    let der = 'aucune';
+    const L = await S.liste(async u => { const t = await get(u); der = `${t.length} caractères, titre « ${texte(t.match(/<title[^>]*>([^<]{0,90})/i)?.[1] || 'absent')} »`; return t; }, suivies), vus = new Set(); info.vues = L.vues ?? L.length;
+    if (!info.vues) throw new Error(`aucune annonce lue (dernière page : ${der})`);
     for (const a of L) {
       if (!a.ref || vus.has(a.ref)) continue; vus.add(a.ref);
       const id = cle + '-' + a.ref, v = avant.get(id);
@@ -49,7 +53,7 @@ async function site(cle, S) {
         if (pub && Date.now() - Date.parse(`${pub[3]}-${pub[2]}-${pub[1]}`) > 548 * 864e5) { ec('annonce trop ancienne'); continue; }
         const f = faits(t, a.titre), bail = !!S.bail || f.bail, z = a.zone || zone(t);
         if (!z) { ec('hors zone'); continue; }
-        b = { id, site: S.nom, url: a.url, zone: z, prix: a.prix || S.prix?.(t) || null, ch: a.ch || f.ch || null, unites: f.unites || null, sdb: f.sdb ?? null, m2: a.m2 || f.m2 || null, licence: f.licence, marche: f.marche, genre: bail ? 'hebergement' : f.genre, projet: f.projet, bail, version: VERSION, lu: jour };
+        b = { id, site: S.nom, url: a.url, zone: z, ville: a.zone === z ? a.ville : undefined, prix: a.prix || S.prix?.(t) || null, ch: a.ch || f.ch || null, unites: f.unites || null, sdb: f.sdb ?? null, m2: a.m2 || f.m2 || null, licence: f.licence, marche: f.marche, genre: bail ? 'hebergement' : f.genre, projet: f.projet, bail, version: VERSION, lu: jour };
       }
       if (!b.prix && !b.bail) { ec('prix absent'); continue; }
       if (!b.bail && (b.prix < CRIT.prixMin || b.prix > CRIT.prixMax)) { ec('hors budget'); continue; }
@@ -83,8 +87,8 @@ for (const b of biens) {
 }
 const rend = b => calculable(b) ? calc(reglages(b), b.prix) : null;
 const connus = new Set(ancien.biens.flatMap(b => [b.id, ...(b.aussi || []).map(x => x.id)]));
-const nouveaux = uniques.filter(b => b.actif && ![b.id, ...(b.aussi || []).map(x => x.id)].some(i => connus.has(i)));
-const baisses = uniques.filter(b => b.actif && !nouveaux.includes(b) && b.histo.length > 1 && b.prix < avant.get(b.id)?.prix);
+const nouveaux = uniques.filter(b => b.actif && suivi(b) && ![b.id, ...(b.aussi || []).map(x => x.id)].some(i => connus.has(i)));
+const baisses = uniques.filter(b => b.actif && suivi(b) && !nouveaux.includes(b) && b.histo.length > 1 && b.prix < avant.get(b.id)?.prix);
 
 const eur = n => Math.round(n).toLocaleString('fr-FR').replace(/\u202f/g, ' ') + ' €';
 const lien = process.env.GITHUB_REPOSITORY ? `https://${process.env.GITHUB_REPOSITORY.split('/')[0].toLowerCase()}.github.io/${process.env.GITHUB_REPOSITORY.split('/')[1]}/` : 'https://example.com/';
@@ -93,7 +97,7 @@ const tri = L => [...L].sort((a, b) => (b.genre === 'hebergement') - (a.genre ==
 const compte = (n, un, plus) => n ? `${n} ${n > 1 ? plus : un}` : '';
 function message() {
   const pannes = Object.values(sites).filter(s => s.panne === 3).map(s => s.nom);
-  if (premier) return { titre: `${uniques.length} biens à trier`, corps: tri(uniques).slice(0, 3).map(ligne).join('\n') };
+  if (premier) return { titre: `${uniques.filter(suivi).length} biens à trier`, corps: tri(uniques.filter(suivi)).slice(0, 3).map(ligne).join('\n') };
   const L = [...tri(baisses).map(b => `Baisse : ${ligne(b)}, au lieu de ${eur(b.histo.at(-2)[1])}`), ...tri(nouveaux).map(ligne)];
   const titre = [compte(nouveaux.length, 'nouveau bien', 'nouveaux biens'), compte(baisses.length, 'baisse de prix', 'baisses de prix')].filter(Boolean).join(', ');
   const corps = [...L.slice(0, 4), L.length > 4 ? `Et ${L.length - 4} de plus dans l'application.` : '', pannes.length ? `Site illisible depuis 3 passages : ${pannes.join(', ')}.` : ''].filter(Boolean).join('\n');
@@ -105,7 +109,7 @@ let etats = [];
 if (msg && !TEST) etats = await Promise.all(codes.map(c => notifier(c, msg, lien)));
 const notif = msg && !TEST ? { ok: etats.filter(e => e === 'ok').length, perdus: etats.filter(e => e !== 'ok').length } : ancien.notif || { ok: 0, perdus: 0 };
 if (etats.some(e => e !== 'ok')) process.exitCode = 1;
-await writeFile(FICHIER, JSON.stringify({ maj: new Date().toISOString(), notif, sites, biens: uniques }, null, 1));
+await writeFile(FICHIER, JSON.stringify({ maj: new Date().toISOString(), suivies, notif, sites, biens: uniques }, null, 1));
 console.log(Object.values(sites).map(s => `${s.nom}: ${s.erreur ? 'ERREUR ' + s.erreur : `${s.vues} vues, ${s.retenus} retenus ${JSON.stringify(s.ecartes)}`}`).join('\n'));
-console.log(`\n${uniques.length} biens uniques, ${nouveaux.length} nouveaux, ${baisses.length} baisses. Notifications : ${etats.join(', ') || 'aucune envoyée'}\n\n${msg ? msg.titre + '\n' + msg.corps : 'Rien à signaler'}`);
+console.log(`\n${uniques.length} biens uniques dont ${uniques.filter(suivi).length} dans les villes suivies, ${nouveaux.length} nouveaux, ${baisses.length} baisses. Notifications : ${etats.join(', ') || 'aucune envoyée'}\n\n${msg ? msg.titre + '\n' + msg.corps : 'Rien à signaler'}`);
 if (Object.values(sites).every(s => s.erreur)) process.exitCode = 1;

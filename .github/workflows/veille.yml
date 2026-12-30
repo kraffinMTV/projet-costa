@@ -3,6 +3,14 @@ on:
   schedule:
     - cron: '17 6 * * *' # 7 h 17 en hiver, 8 h 17 en été (heure de Madrid)
   workflow_dispatch:
+    inputs:
+      villes:
+        description: Villes suivies pour les notifications (rempli par l'application)
+        required: false
+        type: string
+  push: # chaque nouvelle version du robot est essayée tout de suite
+    branches: [main]
+    paths: ['robot/**', '.github/workflows/veille.yml']
 permissions:
   contents: write
 concurrency:
@@ -10,7 +18,7 @@ concurrency:
 jobs:
   veille:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -22,6 +30,7 @@ jobs:
         continue-on-error: true
         run: node robot/veille.js
         env:
+          VILLES: ${{ inputs.villes }}
           PUSH_1: ${{ secrets.PUSH_1 }}
           PUSH_2: ${{ secrets.PUSH_2 }}
           PUSH_3: ${{ secrets.PUSH_3 }}

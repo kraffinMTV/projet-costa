@@ -31,6 +31,27 @@ L'application sera à l'adresse `https://VOTRE-NOM.github.io/projet-costa/`.
 
 Ensuite, le robot passe chaque matin vers 7 h 17 (8 h 17 en été), parfois avec du retard. Il n'envoie une notification que s'il y a un nouveau bien, une baisse de prix ou un site illisible trois fois de suite.
 
+## 4. Lancer une recherche depuis l'application (facultatif)
+
+Le bouton **Chercher**, en haut de l'application, lance le robot quand vous voulez. Il lui faut une clé GitHub, à créer une fois :
+
+1. Sur GitHub, ouvrez https://github.com/settings/personal-access-tokens/new
+2. **Token name** : `projet-costa`. **Expiration** : la durée la plus longue proposée. À cette date, il faudra refaire une clé.
+3. **Repository access** : **Only select repositories**, puis choisissez `projet-costa`.
+4. **Permissions**, **Repository permissions**, **Actions** : **Read and write**. Ne touchez à rien d'autre.
+5. **Generate token**, puis copiez la clé affichée. Elle ne sera plus jamais montrée.
+6. Sur le téléphone : **Paramètres**, **Recherche à la demande**, collez la clé, puis **Enregistrer la clé**.
+
+Cette clé permet seulement de lancer le robot de ce dépôt. Elle reste sur le téléphone. Ne l'envoyez dans aucune conversation.
+
+## 5. Choisir les villes
+
+Le robot lit toute la province de Málaga. Dans l'onglet **Villes**, ouvrez **Ajouter ou retirer des villes** et cochez : la liste des biens change tout de suite, sans rien demander à personne.
+
+- Chaque ville a son prix par nuit et son remplissage, à régler au même endroit. L'estimation de départ reste affichée dessous.
+- Une ville ajoutée part d'une hypothèse générale : tant qu'elle n'est pas réglée, ses biens ne dépassent pas « À vérifier ».
+- Pour que les notifications suivent aussi la nouvelle liste, touchez **Chercher** après avoir coché (il faut la clé de l'étape 4). Sans clé, elles restent sur les villes de départ.
+
 ## Envoyer une nouvelle version
 
 Demandez le changement à Claude, regardez la version d'essai, puis dites-lui de l'envoyer. L'application se met à jour à l'ouverture suivante. Les statuts et commentaires sont conservés.

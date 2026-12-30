@@ -1,5 +1,16 @@
 {
- "maj": "2026-12-30T10:17:08.835Z",
+ "maj": "2026-12-30T10:38:49.437Z",
+ "suivies": [
+  "estepona",
+  "benahavis",
+  "sanpedro",
+  "marbella",
+  "mijas",
+  "fuengirola",
+  "benalmadena",
+  "torremolinos",
+  "malaga"
+ ],
  "notif": {
   "ok": 0,
   "perdus": 0
@@ -8,21 +19,25 @@
   "thinkspain": {
    "nom": "thinkSPAIN",
    "date": "2026-12-30",
-   "vues": 0,
-   "retenus": 0,
-   "ecartes": {},
-   "erreur": "aucune annonce lue",
-   "panne": 1
+   "vues": 85,
+   "retenus": 49,
+   "ecartes": {
+    "hors budget": 26,
+    "trop petit": 9,
+    "trop grand": 1
+   },
+   "erreur": null,
+   "panne": 0
   },
   "habitaclia": {
    "nom": "Habitaclia",
    "date": "2026-12-30",
-   "vues": 164,
-   "retenus": 79,
+   "vues": 309,
+   "retenus": 108,
    "ecartes": {
-    "hors budget": 53,
-    "trop grand": 7,
-    "trop petit": 25
+    "trop petit": 34,
+    "hors budget": 65,
+    "trop grand": 20
    },
    "erreur": null,
    "panne": 0
@@ -30,13 +45,13 @@
   "pisos": {
    "nom": "Pisos.com",
    "date": "2026-12-30",
-   "vues": 316,
-   "retenus": 76,
+   "vues": 228,
+   "retenus": 120,
    "ecartes": {
-    "trop grand": 6,
-    "hors budget": 29,
-    "trop petit": 25,
-    "hors zone": 10
+    "trop petit": 36,
+    "hors budget": 48,
+    "trop grand": 19,
+    "prix absent": 5
    },
    "erreur": null,
    "panne": 0
@@ -64,7 +79,7 @@
   "negocios": {
    "nom": "Negociosenventa",
    "date": "2026-12-30",
-   "vues": 109,
+   "vues": 111,
    "retenus": 0,
    "ecartes": {
     "annonce trop ancienne": 1
@@ -100,6 +115,66 @@
     [
      "2026-12-30",
      990000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-508cd2ad-d360-47b6-9620-22c789819bac",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/casco-historico/ronda/508cd2ad-d360-47b6-9620-22c789819bac/d",
+   "zone": "ronda",
+   "ville": "Ronda",
+   "prix": 2500000,
+   "ch": 13,
+   "unites": null,
+   "sdb": 7,
+   "m2": 1000,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 13 chambres, Ronda",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2500000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-a8b21cad-4aaa-40e1-860d-a58f9af53863",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/diseminado/casares-pueblo/casares/a8b21cad-4aaa-40e1-860d-a58f9af53863/d",
+   "zone": "casares",
+   "ville": "Casares",
+   "prix": 1840000,
+   "ch": 8,
+   "unites": null,
+   "sdb": 3,
+   "m2": 859,
+   "licence": "annoncee",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 8 chambres, Casares",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1840000
     ]
    ]
   },
@@ -299,6 +374,36 @@
    ]
   },
   {
+   "id": "pisos-65007903554",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-almogia_centro_urbano-65007903554_105300/",
+   "zone": "almogia",
+   "ville": "Almogía",
+   "prix": 2200000,
+   "ch": 14,
+   "unites": null,
+   "sdb": 14,
+   "m2": 1295,
+   "licence": "annoncee",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 14 chambres, Almogía",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2200000
+    ]
+   ]
+  },
+  {
    "id": "pisos-67519800478",
    "site": "Pisos.com",
    "url": "https://www.pisos.com/comprar/edificio-centro_historico_la_merced29008-67519800478_996666/",
@@ -324,6 +429,36 @@
     [
      "2026-12-30",
      2400000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-10169103",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/10169103",
+   "zone": "alora",
+   "ville": "Álora",
+   "prix": 795000,
+   "ch": 5,
+   "unites": null,
+   "sdb": 4,
+   "m2": 80000,
+   "licence": "annoncee",
+   "marche": "non",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 5 chambres, Álora",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     795000
     ]
    ]
   },
@@ -386,6 +521,36 @@
    ]
   },
   {
+   "id": "thinkspain-8166073",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/8166073",
+   "zone": "velez-malaga",
+   "ville": "Vélez-Málaga",
+   "prix": 950000,
+   "ch": 6,
+   "unites": null,
+   "sdb": 2,
+   "m2": 2666,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 6 chambres, Vélez-Málaga",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     950000
+    ]
+   ]
+  },
+  {
    "id": "thinkspain-9807182",
    "site": "thinkSPAIN",
    "url": "https://www.thinkspain.com/es/venta-viviendas/9807182",
@@ -411,6 +576,36 @@
     [
      "2026-12-30",
      1700000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-9882477",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/9882477",
+   "zone": "almogia",
+   "ville": "Almogía",
+   "prix": 2200000,
+   "ch": 13,
+   "unites": null,
+   "sdb": 14,
+   "m2": 1700,
+   "licence": "annoncee",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 13 chambres, Almogía",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2200000
     ]
    ]
   },
@@ -509,6 +704,48 @@
    ]
   },
   {
+   "id": "habitaclia-43f57d8a-4576-4245-95bf-b656a7e1862c",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/2-calle-san-antonio-tabares/centro/ronda/43f57d8a-4576-4245-95bf-b656a7e1862c/d",
+   "zone": "ronda",
+   "ville": "Ronda",
+   "prix": 1468000,
+   "ch": 12,
+   "unites": null,
+   "sdb": null,
+   "m2": 406,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 12 chambres, Ronda",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1468000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-61749683263",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-ronda_centro_urbano-61749683263_100500/"
+    },
+    {
+     "id": "thinkspain-9616077",
+     "site": "thinkSPAIN",
+     "url": "https://www.thinkspain.com/es/venta-viviendas/9616077"
+    }
+   ]
+  },
+  {
    "id": "habitaclia-51fc4711-e841-4ad0-b6f6-263571d8dd57",
    "site": "Habitaclia",
    "url": "https://www.habitaclia.com/comprar/inversion/calle-maestro-pablo-luna-16/bailen-miraflores/malaga-capital/51fc4711-e841-4ad0-b6f6-263571d8dd57/d",
@@ -545,6 +782,118 @@
    ]
   },
   {
+   "id": "habitaclia-67bfe617-106b-4f97-b0fa-e9528acbbec0",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/casarabonela/67bfe617-106b-4f97-b0fa-e9528acbbec0/d",
+   "zone": "casarabonela",
+   "ville": "Casarabonela",
+   "prix": 495000,
+   "ch": 7,
+   "unites": null,
+   "sdb": 1,
+   "m2": 535,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 7 chambres, Casarabonela",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     495000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-77b0afdd-9a72-4e47-a2be-20bbc371cd32",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/avenida-reyes-catolicos/centro/alhaurin-de-la-torre/77b0afdd-9a72-4e47-a2be-20bbc371cd32/d",
+   "zone": "alhaurin-de-la-torre",
+   "ville": "Alhaurín de la Torre",
+   "prix": 750000,
+   "ch": 12,
+   "unites": null,
+   "sdb": 12,
+   "m2": 879,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 12 chambres, Alhaurín de la Torre",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     750000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "habitaclia-f339058c-9fc6-4b86-8cd5-fa34a4fcb986",
+     "site": "Habitaclia",
+     "url": "https://www.habitaclia.com/comprar/inversion/avenida-reyes-catolicos/centro/alhaurin-de-la-torre/f339058c-9fc6-4b86-8cd5-fa34a4fcb986/d"
+    },
+    {
+     "id": "pisos-55067513877",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-vinagrande-55067513877_100500/"
+    },
+    {
+     "id": "pisos-65924253798",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-manantiales_cortijos_del_sol_fuensanguinea-65924253798_106100/"
+    },
+    {
+     "id": "pisos-65926848612",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-alhaurin_de_la_torre-65926848612_106100/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-77fffd4d-0cba-40cc-855e-022e3a3fad62",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/c-baja-44b-29770-torrox-malaga-spain-34/torrox-pueblo/torrox/77fffd4d-0cba-40cc-855e-022e3a3fad62/d",
+   "zone": "torrox",
+   "ville": "Torrox",
+   "prix": 890000,
+   "ch": 9,
+   "unites": null,
+   "sdb": 12,
+   "m2": 698,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 9 chambres, Torrox",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     890000
+    ]
+   ]
+  },
+  {
    "id": "habitaclia-9fd5d79a-e3f7-427a-9317-c3a44dfe09f6",
    "site": "Habitaclia",
    "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/9fd5d79a-e3f7-427a-9317-c3a44dfe09f6/d",
@@ -570,6 +919,36 @@
     [
      "2026-12-30",
      1700000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-a0e9a0b7-4a65-4f8b-a1b6-926eb48b9fb1",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/guaro/a0e9a0b7-4a65-4f8b-a1b6-926eb48b9fb1/d",
+   "zone": "guaro",
+   "ville": "Guaro",
+   "prix": 750000,
+   "ch": 14,
+   "unites": 5,
+   "sdb": 14,
+   "m2": 626,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Appartements touristiques, 5 logements, Guaro",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     750000
     ]
    ]
   },
@@ -651,6 +1030,73 @@
    ]
   },
   {
+   "id": "habitaclia-ceb8f792-25f5-468a-8b42-880bca251441",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/pizarra/ceb8f792-25f5-468a-8b42-880bca251441/d",
+   "zone": "pizarra",
+   "ville": "Pizarra",
+   "prix": 775000,
+   "ch": 14,
+   "unites": null,
+   "sdb": 16,
+   "m2": 721,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 14 chambres, Pizarra",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     775000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-65097130606",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-pizarra_centro_urbano-65097130606_100500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-d6f3bf53-dbfc-4a51-ae21-5d78739e9ec4",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/casco-historico/ronda/d6f3bf53-dbfc-4a51-ae21-5d78739e9ec4/d",
+   "zone": "ronda",
+   "ville": "Ronda",
+   "prix": 750000,
+   "ch": 5,
+   "unites": null,
+   "sdb": 5,
+   "m2": 480,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 5 chambres, Ronda",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     750000
+    ]
+   ]
+  },
+  {
    "id": "habitaclia-dc6ac62f-5df7-4463-9d99-f589995f1b74",
    "site": "Habitaclia",
    "url": "https://www.habitaclia.com/comprar/inversion/de-juan-sebastian-elcano/este/malaga-capital/dc6ac62f-5df7-4463-9d99-f589995f1b74/d",
@@ -728,6 +1174,85 @@
    ]
   },
   {
+   "id": "habitaclia-e19bd3be-6cbe-4040-a700-0256d38da684",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/gibralgalia/cartama/e19bd3be-6cbe-4040-a700-0256d38da684/d",
+   "zone": "cartama",
+   "ville": "Cártama",
+   "prix": 550000,
+   "ch": 8,
+   "unites": null,
+   "sdb": 7,
+   "m2": 302,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 8 chambres, Cártama",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     550000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-63346201383",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-cartama_casablanca-63346201383_101800/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-f032dec4-21bd-4e41-b066-51761026b894",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/villanueva-de-algaidas/f032dec4-21bd-4e41-b066-51761026b894/d",
+   "zone": "villanueva-de-algaidas",
+   "ville": "Villanueva de Algaidas",
+   "prix": 499000,
+   "ch": 11,
+   "unites": null,
+   "sdb": 11,
+   "m2": 988,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 11 chambres, Villanueva de Algaidas",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     499000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-67524639864",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-villanueva_de_algaidas_centro_urbano-67524639864_105000/"
+    },
+    {
+     "id": "pisos-68347301789",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-villanueva_de_algaidas_centro_urbano-68347301789_106000/"
+    }
+   ]
+  },
+  {
    "id": "habitaclia-f2f8cb8c-0c22-4d34-b268-78ffc05eb07c",
    "site": "Habitaclia",
    "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/f2f8cb8c-0c22-4d34-b268-78ffc05eb07c/d",
@@ -786,6 +1311,78 @@
    ]
   },
   {
+   "id": "pisos-35048633800",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-macharaviaya_centro_urbano-35048633800_108400/",
+   "zone": "macharaviaya",
+   "ville": "Macharaviaya",
+   "prix": 995000,
+   "ch": 7,
+   "unites": null,
+   "sdb": 7,
+   "m2": 400,
+   "licence": "annoncee",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 7 chambres, Macharaviaya",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     995000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "thinkspain-4911969",
+     "site": "thinkSPAIN",
+     "url": "https://www.thinkspain.com/es/venta-viviendas/4911969"
+    },
+    {
+     "id": "thinkspain-9398404",
+     "site": "thinkSPAIN",
+     "url": "https://www.thinkspain.com/es/venta-viviendas/9398404"
+    }
+   ]
+  },
+  {
+   "id": "pisos-53432225483",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-torrox_nucleo29770-53432225483_109300/",
+   "zone": "torrox",
+   "ville": "Torrox",
+   "prix": 950000,
+   "ch": 12,
+   "unites": null,
+   "sdb": 12,
+   "m2": 408,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 12 chambres, Torrox",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     950000
+    ]
+   ]
+  },
+  {
    "id": "pisos-65062376312",
    "site": "Pisos.com",
    "url": "https://www.pisos.com/comprar/edificio-huelin_la_princesa_jardin_de_la_abadia29002-65062376312_106100/",
@@ -811,6 +1408,186 @@
     [
      "2026-12-30",
      890000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-65921880132",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-ronda_centro_urbano-65921880132_100500/",
+   "zone": "ronda",
+   "ville": "Ronda",
+   "prix": 835000,
+   "ch": 11,
+   "unites": null,
+   "sdb": 4,
+   "m2": 483,
+   "licence": "annoncee",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 11 chambres, Ronda",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     835000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-68347982057",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-ronda_centro_urbano-68347982057_105600/",
+   "zone": "ronda",
+   "ville": "Ronda",
+   "prix": 1150000,
+   "ch": 18,
+   "unites": null,
+   "sdb": 18,
+   "m2": 1806,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 18 chambres, Ronda",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1150000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-68406551816",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-montejaque_centro_urbano-68406551816_105600/",
+   "zone": "montejaque",
+   "ville": "Montejaque",
+   "prix": 1200000,
+   "ch": 14,
+   "unites": null,
+   "sdb": 14,
+   "m2": 771,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 14 chambres, Montejaque",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1200000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-10031068",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/10031068",
+   "zone": "villanueva-de-la-concepcion",
+   "ville": "Villanueva de la Concepcion",
+   "prix": 849000,
+   "ch": 7,
+   "unites": null,
+   "sdb": 7,
+   "m2": null,
+   "licence": "annoncee",
+   "marche": "non",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 7 chambres, Villanueva de la Concepcion",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     849000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-10146768",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/10146768",
+   "zone": "colmenar",
+   "ville": "Colmenar",
+   "prix": 1185000,
+   "ch": 6,
+   "unites": null,
+   "sdb": 4,
+   "m2": 606,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 6 chambres, Colmenar",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1185000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-10161775",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/10161775",
+   "zone": "ronda",
+   "ville": "Ronda",
+   "prix": 750000,
+   "ch": 12,
+   "unites": null,
+   "sdb": 12,
+   "m2": 45000,
+   "licence": "inconnue",
+   "marche": "non",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 12 chambres, Ronda",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     750000
     ]
    ]
   },
@@ -844,6 +1621,306 @@
    ]
   },
   {
+   "id": "thinkspain-6003445",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/6003445",
+   "zone": "ronda",
+   "ville": "Ronda",
+   "prix": 1895000,
+   "ch": 15,
+   "unites": null,
+   "sdb": 17,
+   "m2": 50,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 15 chambres, Ronda",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1895000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-7395664",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/7395664",
+   "zone": "velez-malaga",
+   "ville": "Vélez-Málaga",
+   "prix": 530250,
+   "ch": 18,
+   "unites": 9,
+   "sdb": 9,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Appartements touristiques, 9 logements, Vélez-Málaga",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     530250
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-8083082",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/8083082",
+   "zone": "villanueva-de-la-concepcion",
+   "ville": "Villanueva de la Concepcion",
+   "prix": 650000,
+   "ch": 7,
+   "unites": null,
+   "sdb": 2,
+   "m2": 456,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 7 chambres, Villanueva de la Concepcion",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     650000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-8146344",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/8146344",
+   "zone": "torrox",
+   "ville": "Torrox",
+   "prix": 880000,
+   "ch": 7,
+   "unites": null,
+   "sdb": 5,
+   "m2": 5569,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 7 chambres, Torrox",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     880000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-8187467",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/8187467",
+   "zone": "benamargosa",
+   "ville": "Benamargosa",
+   "prix": 429900,
+   "ch": 6,
+   "unites": null,
+   "sdb": 3,
+   "m2": 472,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 6 chambres, Benamargosa",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     429900
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-8489099",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/8489099",
+   "zone": "velez-malaga",
+   "ville": "Vélez-Málaga",
+   "prix": 425000,
+   "ch": 10,
+   "unites": null,
+   "sdb": 2,
+   "m2": 224,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 10 chambres, Vélez-Málaga",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     425000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-8591728",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/8591728",
+   "zone": "torrox",
+   "ville": "Torrox",
+   "prix": 1200000,
+   "ch": 8,
+   "unites": null,
+   "sdb": 4,
+   "m2": 500,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 8 chambres, Torrox",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1200000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-8620480",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/8620480",
+   "zone": "alhaurin-el-grande",
+   "ville": "Alhaurín el Grande",
+   "prix": 425000,
+   "ch": 5,
+   "unites": null,
+   "sdb": 4,
+   "m2": 500,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 5 chambres, Alhaurín el Grande",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     425000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-8878567",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/8878567",
+   "zone": "velez-malaga",
+   "ville": "Vélez-Málaga",
+   "prix": 480000,
+   "ch": 5,
+   "unites": null,
+   "sdb": null,
+   "m2": null,
+   "licence": "annoncee",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 5 chambres, Vélez-Málaga",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     480000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-8882004",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/8882004",
+   "zone": "montejaque",
+   "ville": "Montejaque",
+   "prix": 1200000,
+   "ch": 17,
+   "unites": null,
+   "sdb": 14,
+   "m2": 2600,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 17 chambres, Montejaque",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1200000
+    ]
+   ]
+  },
+  {
    "id": "thinkspain-8895310",
    "site": "thinkSPAIN",
    "url": "https://www.thinkspain.com/es/venta-viviendas/8895310",
@@ -870,6 +1947,163 @@
      "2026-12-30",
      1800000
     ]
+   ]
+  },
+  {
+   "id": "thinkspain-8912313",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/8912313",
+   "zone": "ronda",
+   "ville": "Ronda",
+   "prix": 1150000,
+   "ch": 15,
+   "unites": null,
+   "sdb": 18,
+   "m2": 6500,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 15 chambres, Ronda",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1150000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-9399796",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/9399796",
+   "zone": "vinuela",
+   "ville": "Viñuela",
+   "prix": 389000,
+   "ch": 12,
+   "unites": null,
+   "sdb": 12,
+   "m2": 59,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 12 chambres, Viñuela",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     389000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-9948812",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/9948812",
+   "zone": "alora",
+   "ville": "Álora",
+   "prix": 725000,
+   "ch": 5,
+   "unites": null,
+   "sdb": null,
+   "m2": 269,
+   "licence": "annoncee",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 5 chambres, Álora",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     725000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-9999035",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/9999035",
+   "zone": "alhaurin-de-la-torre",
+   "ville": "Alhaurín de la Torre",
+   "prix": 840000,
+   "ch": 7,
+   "unites": null,
+   "sdb": 6,
+   "m2": 425,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 7 chambres, Alhaurín de la Torre",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     840000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-0ef01ea5-1341-419e-a55d-a7657e30c075",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/calle-alfredo-krauss-1e/velez-malaga-ciudad/velez-malaga/0ef01ea5-1341-419e-a55d-a7657e30c075/d",
+   "zone": "velez-malaga",
+   "ville": "Vélez-Málaga",
+   "prix": 850000,
+   "ch": 7,
+   "unites": null,
+   "sdb": 3,
+   "m2": 950,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 7 chambres, Vélez-Málaga",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     850000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-68382334128",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-nucleo_urbano_oeste29700-68382334128_525502/"
+    }
    ]
   },
   {
@@ -906,6 +2140,36 @@
      "site": "Pisos.com",
      "url": "https://www.pisos.com/comprar/edificio-casco_antiguo_barrio29601-68353068007_100500/"
     }
+   ]
+  },
+  {
+   "id": "habitaclia-2479bde8-d203-4fbb-933c-9cc5bcb86566",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/velez-malaga-ciudad/velez-malaga/2479bde8-d203-4fbb-933c-9cc5bcb86566/d",
+   "zone": "velez-malaga",
+   "ville": "Vélez-Málaga",
+   "prix": 480000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 600,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 600 m², Vélez-Málaga",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     480000
+    ]
    ]
   },
   {
@@ -982,6 +2246,53 @@
      "id": "pisos-68403013263",
      "site": "Pisos.com",
      "url": "https://www.pisos.com/comprar/edificio-san_pedro_pueblo29670-68403013263_100500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-2d9a8d9b-3fdd-4cc6-8469-cbc854c7f514",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/lugar-partido-rural-la-parchite-1373/partidas-norte/ronda/2d9a8d9b-3fdd-4cc6-8469-cbc854c7f514/d",
+   "zone": "ronda",
+   "ville": "Ronda",
+   "prix": 1800000,
+   "ch": 8,
+   "unites": null,
+   "sdb": 8,
+   "m2": 866,
+   "licence": "inconnue",
+   "marche": "non",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 8 chambres, Ronda",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1800000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-70083082832",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-la_cimada-70083082832_100500/"
+    },
+    {
+     "id": "thinkspain-10076704",
+     "site": "thinkSPAIN",
+     "url": "https://www.thinkspain.com/es/venta-viviendas/10076704"
+    },
+    {
+     "id": "thinkspain-9517852",
+     "site": "thinkSPAIN",
+     "url": "https://www.thinkspain.com/es/venta-viviendas/9517852"
     }
    ]
   },
@@ -1150,6 +2461,66 @@
    ]
   },
   {
+   "id": "habitaclia-7a4a3c7c-c131-4e61-bcf2-b3e591d3f75d",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/alora/7a4a3c7c-c131-4e61-bcf2-b3e591d3f75d/d",
+   "zone": "alora",
+   "ville": "Álora",
+   "prix": 250000,
+   "ch": 6,
+   "unites": null,
+   "sdb": 4,
+   "m2": 340,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 6 chambres, Álora",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     250000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-813429c8-29c3-45f3-ab2c-1d7b33f4fe7a",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/comares/813429c8-29c3-45f3-ab2c-1d7b33f4fe7a/d",
+   "zone": "comares",
+   "ville": "Comares",
+   "prix": 620000,
+   "ch": 7,
+   "unites": null,
+   "sdb": 7,
+   "m2": 170,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 7 chambres, Comares",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     620000
+    ]
+   ]
+  },
+  {
    "id": "habitaclia-9411490e-8f82-4fce-850a-8f533880767e",
    "site": "Habitaclia",
    "url": "https://www.habitaclia.com/comprar/inversion/camino-de-los-almendrales-105/centro/malaga-capital/9411490e-8f82-4fce-850a-8f533880767e/d",
@@ -1302,6 +2673,43 @@
    ]
   },
   {
+   "id": "habitaclia-b740d391-e528-4ac1-9f4b-1d664393fcf6",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/villanueva-del-trabuco/b740d391-e528-4ac1-9f4b-1d664393fcf6/d",
+   "zone": "villanueva-del-trabuco",
+   "ville": "Villanueva del Trabuco",
+   "prix": 475500,
+   "ch": 5,
+   "unites": null,
+   "sdb": 4,
+   "m2": 244,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 5 chambres, Villanueva del Trabuco",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     475500
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-67566707176",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-villanueva_del_trabuco_centro_urbano-67566707176_105000/"
+    }
+   ]
+  },
+  {
    "id": "habitaclia-c7db6857-d32a-43ba-acbf-41cac28648a4",
    "site": "Habitaclia",
    "url": "https://www.habitaclia.com/comprar/inversion/los-ficus/ciudad-jardin/malaga-capital/c7db6857-d32a-43ba-acbf-41cac28648a4/d",
@@ -1397,6 +2805,96 @@
     [
      "2026-12-30",
      1290000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-43400620143",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-alcaucin_centro_urbano-43400620143_109300/",
+   "zone": "alcaucin",
+   "ville": "Alcaucín",
+   "prix": 2495000,
+   "ch": 18,
+   "unites": null,
+   "sdb": 18,
+   "m2": 1618,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 18 chambres, Alcaucín",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2495000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-50094171364",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-antequera_casco_historico-50094171364_100500/",
+   "zone": "antequera",
+   "ville": "Antequera",
+   "prix": 830000,
+   "ch": null,
+   "unites": null,
+   "sdb": 2,
+   "m2": 636,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 636 m², Antequera",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     830000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-55862097771",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-ronda_centro_urbano-55862097771_103800/",
+   "zone": "ronda",
+   "ville": "Ronda",
+   "prix": 1700000,
+   "ch": 7,
+   "unites": null,
+   "sdb": null,
+   "m2": 2800,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 7 chambres, Ronda",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1700000
     ]
    ]
   },
@@ -1517,6 +3015,36 @@
    ]
   },
   {
+   "id": "pisos-68406119358",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-juzcar_centro_urbano-68406119358_105600/",
+   "zone": "juzcar",
+   "ville": "Júzcar",
+   "prix": 350000,
+   "ch": 5,
+   "unites": null,
+   "sdb": 5,
+   "m2": 199,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 5 chambres, Júzcar",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     350000
+    ]
+   ]
+  },
+  {
    "id": "pisos-69261565678",
    "site": "Pisos.com",
    "url": "https://www.pisos.com/comprar/edificio-campanillas_distrito29004-69261565678_500825/",
@@ -1542,6 +3070,96 @@
     [
      "2026-12-30",
      930000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-70061275800",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-capistrano_cueva_de_nerja29787-70061275800_525502/",
+   "zone": "nerja",
+   "ville": "Nerja",
+   "prix": 950000,
+   "ch": null,
+   "unites": null,
+   "sdb": 3,
+   "m2": 300,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 300 m², Nerja",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     950000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-70081295421",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-tolox_centro_urbano-70081295421_105600/",
+   "zone": "tolox",
+   "ville": "Tolox",
+   "prix": 1499000,
+   "ch": 12,
+   "unites": null,
+   "sdb": 12,
+   "m2": 832,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 12 chambres, Tolox",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1499000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-70088859126",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-avenida_de_pescia_la_noria_pueblo_rocio-70088859126_106400/",
+   "zone": "nerja",
+   "ville": "Nerja",
+   "prix": 985000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 450,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 450 m², Nerja",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     985000
     ]
    ]
   },
@@ -1575,6 +3193,66 @@
    ]
   },
   {
+   "id": "thinkspain-10150339",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/10150339",
+   "zone": "casarabonela",
+   "ville": "Casarabonela",
+   "prix": 399950,
+   "ch": 6,
+   "unites": null,
+   "sdb": 6,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 6 chambres, Casarabonela",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     399950
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-10173362",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/10173362",
+   "zone": "villanueva-de-algaidas",
+   "ville": "Villanueva de Algaidas",
+   "prix": 599000,
+   "ch": 6,
+   "unites": null,
+   "sdb": 5,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 6 chambres, Villanueva de Algaidas",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     599000
+    ]
+   ]
+  },
+  {
    "id": "thinkspain-10298089",
    "site": "thinkSPAIN",
    "url": "https://www.thinkspain.com/es/venta-viviendas/10298089",
@@ -1604,6 +3282,126 @@
    ]
   },
   {
+   "id": "thinkspain-5067114",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/5067114",
+   "zone": "rincon-de-la-victoria",
+   "ville": "Rincón de la Victoria",
+   "prix": 994995,
+   "ch": 7,
+   "unites": null,
+   "sdb": 7,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 7 chambres, Rincón de la Victoria",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     994995
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-7551414",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/7551414",
+   "zone": "manilva",
+   "ville": "Manilva",
+   "prix": 850000,
+   "ch": 5,
+   "unites": null,
+   "sdb": 2,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 5 chambres, Manilva",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     850000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-8211688",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/8211688",
+   "zone": "vinuela",
+   "ville": "Viñuela",
+   "prix": 399999,
+   "ch": 12,
+   "unites": null,
+   "sdb": 12,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 12 chambres, Viñuela",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     399999
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-8490937",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/8490937",
+   "zone": "iznate",
+   "ville": "Iznate",
+   "prix": 1352000,
+   "ch": 7,
+   "unites": null,
+   "sdb": 6,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 7 chambres, Iznate",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1352000
+    ]
+   ]
+  },
+  {
    "id": "thinkspain-8855564",
    "site": "thinkSPAIN",
    "url": "https://www.thinkspain.com/es/venta-viviendas/8855564",
@@ -1629,6 +3427,156 @@
     [
      "2026-12-30",
      1950000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-9038278",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/9038278",
+   "zone": "algarrobo",
+   "ville": "Algarrobo",
+   "prix": 895000,
+   "ch": 7,
+   "unites": null,
+   "sdb": 5,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 7 chambres, Algarrobo",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     895000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-9547350",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/9547350",
+   "zone": "ronda",
+   "ville": "Ronda",
+   "prix": 2500000,
+   "ch": 11,
+   "unites": null,
+   "sdb": null,
+   "m2": 457,
+   "licence": "inconnue",
+   "marche": "non",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 11 chambres, Ronda",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2500000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-9720549",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/9720549",
+   "zone": "gaucin",
+   "ville": "Gaucín",
+   "prix": 700000,
+   "ch": 5,
+   "unites": null,
+   "sdb": 8,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": true,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 5 chambres, Gaucín",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     700000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-9731878",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/9731878",
+   "zone": "nerja",
+   "ville": "Nerja",
+   "prix": 1250000,
+   "ch": 13,
+   "unites": null,
+   "sdb": 14,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 13 chambres, Nerja",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1250000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-9756295",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/9756295",
+   "zone": "villanueva-de-la-concepcion",
+   "ville": "Villanueva de la Concepcion",
+   "prix": 1995000,
+   "ch": 13,
+   "unites": null,
+   "sdb": 13,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 13 chambres, Villanueva de la Concepcion",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1995000
     ]
    ]
   },
@@ -1666,6 +3614,36 @@
      "site": "thinkSPAIN",
      "url": "https://www.thinkspain.com/es/venta-viviendas/9888114"
     }
+   ]
+  },
+  {
+   "id": "thinkspain-9850297",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/9850297",
+   "zone": "canillas-de-albaida",
+   "ville": "Canillas de Albaida",
+   "prix": 998000,
+   "ch": 6,
+   "unites": null,
+   "sdb": 7,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "non",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 6 chambres, Canillas de Albaida",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     998000
+    ]
    ]
   },
   {
@@ -1753,6 +3731,48 @@
      "2026-12-30",
      2300000
     ]
+   ]
+  },
+  {
+   "id": "habitaclia-309c17c8-cee1-4d53-8d26-e962c7fabe85",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/casabermeja/309c17c8-cee1-4d53-8d26-e962c7fabe85/d",
+   "zone": "casabermeja",
+   "ville": "Casabermeja",
+   "prix": 400000,
+   "ch": null,
+   "unites": null,
+   "sdb": 3,
+   "m2": 528,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 528 m², Casabermeja",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     400000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-62550585160",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-casabermeja_centro_urbano-62550585160_100500/"
+    },
+    {
+     "id": "pisos-65860793202",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-casabermeja_centro_urbano-65860793202_106100/"
+    }
    ]
   },
   {
@@ -1862,6 +3882,66 @@
    ]
   },
   {
+   "id": "habitaclia-6213bebd-771c-4a68-918c-0bc4fcc26493",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/alameda/6213bebd-771c-4a68-918c-0bc4fcc26493/d",
+   "zone": "alameda",
+   "ville": "Alameda",
+   "prix": 420000,
+   "ch": 5,
+   "unites": null,
+   "sdb": null,
+   "m2": 523,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 5 chambres, Alameda",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     420000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-6a354fae-46da-4f07-be3c-4ae4ca081cba",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/a-377/manilva-pueblo/manilva/6a354fae-46da-4f07-be3c-4ae4ca081cba/d",
+   "zone": "manilva",
+   "ville": "Manilva",
+   "prix": 1400000,
+   "ch": 14,
+   "unites": null,
+   "sdb": null,
+   "m2": 800,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 14 chambres, Manilva",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1400000
+    ]
+   ]
+  },
+  {
    "id": "habitaclia-7339a376-64e0-41d5-8ba4-1f37678edc2b",
    "site": "Habitaclia",
    "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/7339a376-64e0-41d5-8ba4-1f37678edc2b/d",
@@ -1964,6 +4044,80 @@
      "id": "pisos-68430301418",
      "site": "Pisos.com",
      "url": "https://www.pisos.com/comprar/edificio-torremolinos-68430301418_106100/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-88b82425-b55a-4e40-a28f-4cff06c61d20",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/alhaurin-de-la-torre/88b82425-b55a-4e40-a28f-4cff06c61d20/d",
+   "zone": "alhaurin-de-la-torre",
+   "ville": "Alhaurín de la Torre",
+   "prix": 569000,
+   "ch": null,
+   "unites": null,
+   "sdb": 3,
+   "m2": 308,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 308 m², Alhaurín de la Torre",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     569000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-37573978742",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-alhaurin_de_la_torre_centro-37573978742_100500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-89bd412b-ddc8-4db0-a7da-0b1489a5c6f1",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/coin/89bd412b-ddc8-4db0-a7da-0b1489a5c6f1/d",
+   "zone": "coin",
+   "ville": "Coín",
+   "prix": 750000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 700,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 700 m², Coín",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     750000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-55086050397",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-coin_centro_urbano-55086050397_100500/"
     }
    ]
   },
@@ -2404,6 +4558,66 @@
    ]
   },
   {
+   "id": "pisos-41695462266",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-avenida_de_pescia_la_noria_pueblo_rocio-41695462266_526469/",
+   "zone": "nerja",
+   "ville": "Nerja",
+   "prix": 1199000,
+   "ch": null,
+   "unites": null,
+   "sdb": 3,
+   "m2": 596,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 596 m², Nerja",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1199000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-42596576612",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-avenida_de_pescia_la_noria_pueblo_rocio-42596576612_100500/",
+   "zone": "nerja",
+   "ville": "Nerja",
+   "prix": 1200000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 276,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 276 m², Nerja",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1200000
+    ]
+   ]
+  },
+  {
    "id": "pisos-55047517724",
    "site": "Pisos.com",
    "url": "https://www.pisos.com/comprar/edificio-mijas_costa_la_cala_de_mijas-55047517724_100500/",
@@ -2516,6 +4730,73 @@
     [
      "2026-12-30",
      1300000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-65048532364",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-algarrobo_centro_urbano-65048532364_100500/",
+   "zone": "algarrobo",
+   "ville": "Algarrobo",
+   "prix": 1275000,
+   "ch": null,
+   "unites": null,
+   "sdb": 2,
+   "m2": 376,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 376 m², Algarrobo",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1275000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "habitaclia-fc9ef3e3-3f73-46ad-8f70-1b378b565a8d",
+     "site": "Habitaclia",
+     "url": "https://www.habitaclia.com/comprar/inversion/algarrobo-pueblo/algarrobo/fc9ef3e3-3f73-46ad-8f70-1b378b565a8d/d"
+    }
+   ]
+  },
+  {
+   "id": "pisos-65061032729",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-vinuela-65061032729_100500/",
+   "zone": "vinuela",
+   "ville": "Viñuela",
+   "prix": 450000,
+   "ch": null,
+   "unites": null,
+   "sdb": 12,
+   "m2": 786,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 786 m², Viñuela",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     450000
     ]
    ]
   },
@@ -2788,6 +5069,36 @@
    ]
   },
   {
+   "id": "pisos-70059985187",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-cartama_centro_urbano-70059985187_106000/",
+   "zone": "cartama",
+   "ville": "Cártama",
+   "prix": 1300800,
+   "ch": null,
+   "unites": null,
+   "sdb": 1,
+   "m2": 646,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 646 m², Cártama",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1300800
+    ]
+   ]
+  },
+  {
    "id": "pisos-70077199165",
    "site": "Pisos.com",
    "url": "https://www.pisos.com/comprar/edificio-benalmadena_arroyo_de_la_miel29631-70077199165_107700/",
@@ -2846,6 +5157,36 @@
    ]
   },
   {
+   "id": "thinkspain-7896819",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/7896819",
+   "zone": "velez-malaga",
+   "ville": "Vélez-Málaga",
+   "prix": 650000,
+   "ch": 8,
+   "unites": null,
+   "sdb": null,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 8 chambres, Vélez-Málaga",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     650000
+    ]
+   ]
+  },
+  {
    "id": "traspasobar-25276",
    "site": "Traspasobar",
    "url": "https://www.traspasobar.com/anuncio/malaga/traspaso-hostal-25276.html",
@@ -2871,6 +5212,66 @@
     [
      "2026-12-30",
      80000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-0751d312-5b35-478a-a4e1-f71f58de7c10",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/humilladero/0751d312-5b35-478a-a4e1-f71f58de7c10/d",
+   "zone": "humilladero",
+   "ville": "Humilladero",
+   "prix": 300000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 350,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 350 m², Humilladero",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     300000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-0b0986e4-49a3-472e-b8e4-3d31dd9895ff",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/ducto-de-cantarrijan/maro-cuevas-de-nerja/nerja/0b0986e4-49a3-472e-b8e4-3d31dd9895ff/d",
+   "zone": "nerja",
+   "ville": "Nerja",
+   "prix": 750000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 400,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": true,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 400 m², Nerja",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     750000
     ]
    ]
   },
@@ -2907,6 +5308,43 @@
      "id": "pisos-60911181920",
      "site": "Pisos.com",
      "url": "https://www.pisos.com/comprar/edificio-la_union_cruz_del_humilladero_los_tilos29006-60911181920_105600/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-117272b0-9496-48d7-9ed3-81befa7e1e98",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/casabermeja/117272b0-9496-48d7-9ed3-81befa7e1e98/d",
+   "zone": "casabermeja",
+   "ville": "Casabermeja",
+   "prix": 409800,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 394,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 394 m², Casabermeja",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     409800
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-67522252358",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-casabermeja_centro_urbano-67522252358_106600/"
     }
    ]
   },
@@ -3289,6 +5727,36 @@
    ]
   },
   {
+   "id": "habitaclia-ba24e7b7-f50d-4830-9e53-4d795d00ba4a",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/alozaina/ba24e7b7-f50d-4830-9e53-4d795d00ba4a/d",
+   "zone": "alozaina",
+   "ville": "Alozaina",
+   "prix": 330000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 326,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": true,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 326 m², Alozaina",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     330000
+    ]
+   ]
+  },
+  {
    "id": "habitaclia-bd26a8ec-5217-42de-8f75-45780c03d443",
    "site": "Habitaclia",
    "url": "https://www.habitaclia.com/comprar/inversion/alonso-de-cardenas-8/cruz-de-humilladero/malaga-capital/bd26a8ec-5217-42de-8f75-45780c03d443/d",
@@ -3386,6 +5854,36 @@
     [
      "2026-12-30",
      990000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-d7da5be4-f246-4a76-bdac-6902ff7bc5cb",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/tolox/d7da5be4-f246-4a76-bdac-6902ff7bc5cb/d",
+   "zone": "tolox",
+   "ville": "Tolox",
+   "prix": 750000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, Tolox",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     750000
     ]
    ]
   },
@@ -3542,6 +6040,73 @@
    ]
   },
   {
+   "id": "pisos-44212860095",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-caleta_de_velez_lagos29751-44212860095_106700/",
+   "zone": "velez-malaga",
+   "ville": "Vélez-Málaga",
+   "prix": 318100,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 486,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 486 m², Vélez-Málaga",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     318100
+    ]
+   ]
+  },
+  {
+   "id": "pisos-46710040325",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-benaojan_centro_urbano-46710040325_993874/",
+   "zone": "benaojan",
+   "ville": "Benaoján",
+   "prix": 256025,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 718,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 718 m², Benaoján",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     256025
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-68335154983",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-benaojan_centro_urbano-68335154983_105900/"
+    }
+   ]
+  },
+  {
    "id": "pisos-58402856256",
    "site": "Pisos.com",
    "url": "https://www.pisos.com/comprar/edificio-benahavis_nucleo-58402856256_106500/",
@@ -3658,6 +6223,96 @@
    ]
   },
   {
+   "id": "pisos-64208573846",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-arriate_centro_urbano-64208573846_100600/",
+   "zone": "arriate",
+   "ville": "Arriate",
+   "prix": 210000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 256,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 256 m², Arriate",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     210000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-65003816181",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-competa_centro_urbano-65003816181_103800/",
+   "zone": "competa",
+   "ville": "Cómpeta",
+   "prix": 415000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 539,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 539 m², Cómpeta",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     415000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-65901044986",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-valle_de_abdalajis_centro_urbano-65901044986_106100/",
+   "zone": "valle-de-abdalajis",
+   "ville": "Valle de Abdalajís",
+   "prix": 450000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 350,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 350 m², Valle de Abdalajís",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     450000
+    ]
+   ]
+  },
+  {
    "id": "pisos-67503011330",
    "site": "Pisos.com",
    "url": "https://www.pisos.com/comprar/edificio-marbella-67503011330_106500/",
@@ -3683,6 +6338,66 @@
     [
      "2026-12-30",
      1380000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-67513152796",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-torrox-67513152796_106100/",
+   "zone": "torrox",
+   "ville": "Torrox",
+   "prix": 850000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 208,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 208 m², Torrox",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     850000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-67597145500",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-guaro_centro_urbano-67597145500_106500/",
+   "zone": "guaro",
+   "ville": "Guaro",
+   "prix": 350000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 440,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 440 m², Guaro",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     350000
     ]
    ]
   },
@@ -3774,6 +6489,66 @@
    ]
   },
   {
+   "id": "pisos-70001566469",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-vinuela_centro_urbano-70001566469_106400/",
+   "zone": "vinuela",
+   "ville": "Viñuela",
+   "prix": 389000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 786,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 786 m², Viñuela",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     389000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-70010946902",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-ronda_centro_urbano-70010946902_100500/",
+   "zone": "ronda",
+   "ville": "Ronda",
+   "prix": 495000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 545,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 545 m², Ronda",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     495000
+    ]
+   ]
+  },
+  {
    "id": "pisos-70085664015",
    "site": "Pisos.com",
    "url": "https://www.pisos.com/comprar/edificio-el_pinillo29620-70085664015_106100/",
@@ -3828,6 +6603,36 @@
     [
      "2026-12-30",
      1250000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-9183973",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/9183973",
+   "zone": "alhaurin-de-la-torre",
+   "ville": "Alhaurín de la Torre",
+   "prix": 750000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, Alhaurín de la Torre",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     750000
     ]
    ]
   }
