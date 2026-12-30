@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T10:05:43.576Z",
+ "maj": "2026-12-30T10:17:08.835Z",
  "notif": {
   "ok": 0,
   "perdus": 0
@@ -8,15 +8,11 @@
   "thinkspain": {
    "nom": "thinkSPAIN",
    "date": "2026-12-30",
-   "vues": 85,
-   "retenus": 10,
-   "ecartes": {
-    "hors zone": 54,
-    "hors budget": 20,
-    "trop grand": 1
-   },
-   "erreur": null,
-   "panne": 0
+   "vues": 0,
+   "retenus": 0,
+   "ecartes": {},
+   "erreur": "aucune annonce lue",
+   "panne": 1
   },
   "habitaclia": {
    "nom": "Habitaclia",
@@ -68,7 +64,7 @@
   "negocios": {
    "nom": "Negociosenventa",
    "date": "2026-12-30",
-   "vues": 111,
+   "vues": 109,
    "retenus": 0,
    "ecartes": {
     "annonce trop ancienne": 1
@@ -578,6 +574,47 @@
    ]
   },
   {
+   "id": "habitaclia-bb444799-eec8-46f1-845d-6ead76b8dc1b",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/bb444799-eec8-46f1-845d-6ead76b8dc1b/d",
+   "zone": "malaga",
+   "prix": 875000,
+   "ch": 8,
+   "unites": null,
+   "sdb": 3,
+   "m2": 306,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 8 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     875000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-69196106941",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-capuchinos_la_goleta_el_molinillo_segalerva29013-69196106941_100500/"
+    },
+    {
+     "id": "pisos-69258994296",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-huerta_nueva_jardin_de_malaga29013-69258994296_102100/"
+    }
+   ]
+  },
+  {
    "id": "habitaclia-ccf83386-cfd7-47e2-8ced-657a91efb25e",
    "site": "Habitaclia",
    "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/ccf83386-cfd7-47e2-8ced-657a91efb25e/d",
@@ -901,14 +938,14 @@
    ],
    "aussi": [
     {
-     "id": "pisos-70041573961",
-     "site": "Pisos.com",
-     "url": "https://www.pisos.com/comprar/edificio-torremolinos_centro-70041573961_106000/"
-    },
-    {
      "id": "habitaclia-60dc2837-3f05-4318-ab31-f034fe0f4460",
      "site": "Habitaclia",
      "url": "https://www.habitaclia.com/comprar/inversion/calle-dr-jimenez-encina/centro/torremolinos/60dc2837-3f05-4318-ab31-f034fe0f4460/d"
+    },
+    {
+     "id": "pisos-70041573961",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-torremolinos_centro-70041573961_106000/"
     }
    ]
   },
@@ -945,6 +982,47 @@
      "id": "pisos-68403013263",
      "site": "Pisos.com",
      "url": "https://www.pisos.com/comprar/edificio-san_pedro_pueblo29670-68403013263_100500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-2f17e6bb-e0e1-4c1e-8053-8cb5e72a53e9",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/juan-del-encina/centro/malaga-capital/2f17e6bb-e0e1-4c1e-8053-8cb5e72a53e9/d",
+   "zone": "malaga",
+   "prix": 1800000,
+   "ch": null,
+   "unites": null,
+   "sdb": 7,
+   "m2": 352,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 352 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1800000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "habitaclia-be7e8d0b-d3db-4151-8a0d-224d41609e77",
+     "site": "Habitaclia",
+     "url": "https://www.habitaclia.com/comprar/inversion/carretera-de-cadiz/malaga-capital/be7e8d0b-d3db-4151-8a0d-224d41609e77/d"
+    },
+    {
+     "id": "pisos-69255188638",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-capuchinos_la_goleta_el_molinillo_segalerva29013-69255188638_108500/"
     }
    ]
   },
@@ -1188,64 +1266,23 @@
    ]
   },
   {
-   "id": "habitaclia-bb444799-eec8-46f1-845d-6ead76b8dc1b",
+   "id": "habitaclia-abc781d8-b256-40bb-97d1-e107436a4b5c",
    "site": "Habitaclia",
-   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/bb444799-eec8-46f1-845d-6ead76b8dc1b/d",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/abc781d8-b256-40bb-97d1-e107436a4b5c/d",
    "zone": "malaga",
-   "prix": 875000,
-   "ch": 8,
-   "unites": null,
-   "sdb": 3,
-   "m2": 306,
-   "licence": "inconnue",
-   "marche": "oui",
-   "genre": "immeuble",
-   "projet": false,
-   "bail": false,
-   "version": 4,
-   "lu": "2026-12-30",
-   "nom": "Immeuble, 8 chambres, Málaga ville",
-   "premier": "2026-12-30",
-   "dernier": "2026-12-30",
-   "absent": 0,
-   "actif": true,
-   "histo": [
-    [
-     "2026-12-30",
-     875000
-    ]
-   ],
-   "aussi": [
-    {
-     "id": "pisos-69196106941",
-     "site": "Pisos.com",
-     "url": "https://www.pisos.com/comprar/edificio-capuchinos_la_goleta_el_molinillo_segalerva29013-69196106941_100500/"
-    },
-    {
-     "id": "pisos-69258994296",
-     "site": "Pisos.com",
-     "url": "https://www.pisos.com/comprar/edificio-huerta_nueva_jardin_de_malaga29013-69258994296_102100/"
-    }
-   ]
-  },
-  {
-   "id": "habitaclia-be7e8d0b-d3db-4151-8a0d-224d41609e77",
-   "site": "Habitaclia",
-   "url": "https://www.habitaclia.com/comprar/inversion/carretera-de-cadiz/malaga-capital/be7e8d0b-d3db-4151-8a0d-224d41609e77/d",
-   "zone": "malaga",
-   "prix": 1800000,
+   "prix": 890000,
    "ch": null,
    "unites": null,
-   "sdb": 7,
-   "m2": 352,
-   "licence": "inconnue",
+   "sdb": null,
+   "m2": 240,
+   "licence": "encours",
    "marche": "oui",
    "genre": "immeuble",
    "projet": false,
    "bail": false,
    "version": 4,
    "lu": "2026-12-30",
-   "nom": "Immeuble, 352 m², Málaga ville",
+   "nom": "Immeuble, 240 m², Málaga ville",
    "premier": "2026-12-30",
    "dernier": "2026-12-30",
    "absent": 0,
@@ -1253,19 +1290,14 @@
    "histo": [
     [
      "2026-12-30",
-     1800000
+     890000
     ]
    ],
    "aussi": [
     {
-     "id": "habitaclia-2f17e6bb-e0e1-4c1e-8053-8cb5e72a53e9",
-     "site": "Habitaclia",
-     "url": "https://www.habitaclia.com/comprar/inversion/juan-del-encina/centro/malaga-capital/2f17e6bb-e0e1-4c1e-8053-8cb5e72a53e9/d"
-    },
-    {
-     "id": "pisos-69255188638",
+     "id": "pisos-48414600010",
      "site": "Pisos.com",
-     "url": "https://www.pisos.com/comprar/edificio-capuchinos_la_goleta_el_molinillo_segalerva29013-69255188638_108500/"
+     "url": "https://www.pisos.com/comprar/edificio-la_victoria_conde_urena29012-48414600010_109300/"
     }
    ]
   },
@@ -1366,42 +1398,6 @@
      "2026-12-30",
      1290000
     ]
-   ]
-  },
-  {
-   "id": "pisos-48414600010",
-   "site": "Pisos.com",
-   "url": "https://www.pisos.com/comprar/edificio-la_victoria_conde_urena29012-48414600010_109300/",
-   "zone": "malaga",
-   "prix": 890000,
-   "ch": null,
-   "unites": null,
-   "sdb": null,
-   "m2": 240,
-   "licence": "encours",
-   "marche": "oui",
-   "genre": "immeuble",
-   "projet": false,
-   "bail": false,
-   "version": 4,
-   "lu": "2026-12-30",
-   "nom": "Immeuble, 240 m², Málaga ville",
-   "premier": "2026-12-30",
-   "dernier": "2026-12-30",
-   "absent": 0,
-   "actif": true,
-   "histo": [
-    [
-     "2026-12-30",
-     890000
-    ]
-   ],
-   "aussi": [
-    {
-     "id": "habitaclia-abc781d8-b256-40bb-97d1-e107436a4b5c",
-     "site": "Habitaclia",
-     "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/abc781d8-b256-40bb-97d1-e107436a4b5c/d"
-    }
    ]
   },
   {
@@ -1931,6 +1927,47 @@
    ]
   },
   {
+   "id": "habitaclia-7d0160ad-47e6-4c49-9a47-e9433348fb8e",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/torremolinos/7d0160ad-47e6-4c49-9a47-e9433348fb8e/d",
+   "zone": "torremolinos",
+   "prix": 779000,
+   "ch": null,
+   "unites": null,
+   "sdb": 1,
+   "m2": 216,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 216 m², Torremolinos",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     779000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-62578522292",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-torremolinos_centro-62578522292_100500/"
+    },
+    {
+     "id": "pisos-68430301418",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-torremolinos-68430301418_106100/"
+    }
+   ]
+  },
+  {
    "id": "habitaclia-9a879d17-5b77-46a7-95ad-8ff3a929750c",
    "site": "Habitaclia",
    "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/9a879d17-5b77-46a7-95ad-8ff3a929750c/d",
@@ -2201,6 +2238,42 @@
    ]
   },
   {
+   "id": "habitaclia-dc535423-c989-4617-a21a-a20350c4d340",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/europa/centro/torremolinos/dc535423-c989-4617-a21a-a20350c4d340/d",
+   "zone": "torremolinos",
+   "prix": 525000,
+   "ch": null,
+   "unites": null,
+   "sdb": 3,
+   "m2": 196,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 196 m², Torremolinos",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     525000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-59197372061",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-torremolinos_centro-59197372061_106000/"
+    }
+   ]
+  },
+  {
    "id": "habitaclia-de4bf47f-fec4-4c1e-9495-d31c53a1250a",
    "site": "Habitaclia",
    "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/de4bf47f-fec4-4c1e-9495-d31c53a1250a/d",
@@ -2360,42 +2433,6 @@
    ]
   },
   {
-   "id": "pisos-59197372061",
-   "site": "Pisos.com",
-   "url": "https://www.pisos.com/comprar/edificio-torremolinos_centro-59197372061_106000/",
-   "zone": "torremolinos",
-   "prix": 525000,
-   "ch": null,
-   "unites": null,
-   "sdb": 3,
-   "m2": 196,
-   "licence": "inconnue",
-   "marche": "inconnu",
-   "genre": "immeuble",
-   "projet": false,
-   "bail": false,
-   "version": 4,
-   "lu": "2026-12-30",
-   "nom": "Immeuble, 196 m², Torremolinos",
-   "premier": "2026-12-30",
-   "dernier": "2026-12-30",
-   "absent": 0,
-   "actif": true,
-   "histo": [
-    [
-     "2026-12-30",
-     525000
-    ]
-   ],
-   "aussi": [
-    {
-     "id": "habitaclia-dc535423-c989-4617-a21a-a20350c4d340",
-     "site": "Habitaclia",
-     "url": "https://www.habitaclia.com/comprar/inversion/europa/centro/torremolinos/dc535423-c989-4617-a21a-a20350c4d340/d"
-    }
-   ]
-  },
-  {
    "id": "pisos-60840666376",
    "site": "Pisos.com",
    "url": "https://www.pisos.com/comprar/edificio-el_paraiso_atalaya_benamara-60840666376_108900/",
@@ -2451,47 +2488,6 @@
      "2026-12-30",
      2435000
     ]
-   ]
-  },
-  {
-   "id": "pisos-62578522292",
-   "site": "Pisos.com",
-   "url": "https://www.pisos.com/comprar/edificio-torremolinos_centro-62578522292_100500/",
-   "zone": "torremolinos",
-   "prix": 779000,
-   "ch": null,
-   "unites": null,
-   "sdb": 1,
-   "m2": 216,
-   "licence": "inconnue",
-   "marche": "inconnu",
-   "genre": "immeuble",
-   "projet": false,
-   "bail": false,
-   "version": 4,
-   "lu": "2026-12-30",
-   "nom": "Immeuble, 216 m², Torremolinos",
-   "premier": "2026-12-30",
-   "dernier": "2026-12-30",
-   "absent": 0,
-   "actif": true,
-   "histo": [
-    [
-     "2026-12-30",
-     779000
-    ]
-   ],
-   "aussi": [
-    {
-     "id": "pisos-68430301418",
-     "site": "Pisos.com",
-     "url": "https://www.pisos.com/comprar/edificio-torremolinos-68430301418_106100/"
-    },
-    {
-     "id": "habitaclia-7d0160ad-47e6-4c49-9a47-e9433348fb8e",
-     "site": "Habitaclia",
-     "url": "https://www.habitaclia.com/comprar/inversion/centro/torremolinos/7d0160ad-47e6-4c49-9a47-e9433348fb8e/d"
-    }
    ]
   },
   {
