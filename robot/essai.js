@@ -1,0 +1,3 @@
+import http from 'node:http';import fs from 'node:fs';import path from 'node:path';
+const T={'.html':'text/html','.js':'text/javascript','.json':'application/json','.png':'image/png','.webmanifest':'application/manifest+json','.txt':'text/plain'},R=path.resolve(import.meta.dirname,'../docs');
+http.createServer((q,r)=>{let p=path.join(R,decodeURIComponent(new URL(q.url,'http://x').pathname));if(!p.startsWith(R))return r.writeHead(403).end();if(fs.existsSync(p)&&fs.statSync(p).isDirectory())p=path.join(p,'index.html');if(!fs.existsSync(p))return r.writeHead(404).end();r.writeHead(200,{'content-type':T[path.extname(p)]||'application/octet-stream'});fs.createReadStream(p).pipe(r)}).listen(8123,'127.0.0.1');

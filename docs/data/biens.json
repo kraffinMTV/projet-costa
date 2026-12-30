@@ -1,0 +1,3839 @@
+{
+ "maj": "2026-12-30T10:05:43.576Z",
+ "notif": {
+  "ok": 0,
+  "perdus": 0
+ },
+ "sites": {
+  "thinkspain": {
+   "nom": "thinkSPAIN",
+   "date": "2026-12-30",
+   "vues": 85,
+   "retenus": 10,
+   "ecartes": {
+    "hors zone": 54,
+    "hors budget": 20,
+    "trop grand": 1
+   },
+   "erreur": null,
+   "panne": 0
+  },
+  "habitaclia": {
+   "nom": "Habitaclia",
+   "date": "2026-12-30",
+   "vues": 164,
+   "retenus": 79,
+   "ecartes": {
+    "hors budget": 53,
+    "trop grand": 7,
+    "trop petit": 25
+   },
+   "erreur": null,
+   "panne": 0
+  },
+  "pisos": {
+   "nom": "Pisos.com",
+   "date": "2026-12-30",
+   "vues": 316,
+   "retenus": 76,
+   "ecartes": {
+    "trop grand": 6,
+    "hors budget": 29,
+    "trop petit": 25,
+    "hors zone": 10
+   },
+   "erreur": null,
+   "panne": 0
+  },
+  "oi": {
+   "nom": "Oi Real Estate",
+   "date": "2026-12-30",
+   "vues": 63,
+   "retenus": 3,
+   "ecartes": {
+    "hors budget": 1
+   },
+   "erreur": null,
+   "panne": 0
+  },
+  "traspasobar": {
+   "nom": "Traspasobar",
+   "date": "2026-12-30",
+   "vues": 1,
+   "retenus": 1,
+   "ecartes": {},
+   "erreur": null,
+   "panne": 0
+  },
+  "negocios": {
+   "nom": "Negociosenventa",
+   "date": "2026-12-30",
+   "vues": 111,
+   "retenus": 0,
+   "ecartes": {
+    "annonce trop ancienne": 1
+   },
+   "erreur": null,
+   "panne": 0
+  }
+ },
+ "biens": [
+  {
+   "id": "oi-50602",
+   "site": "Oi Real Estate",
+   "url": "https://www.oirealestate.net/propiedad/50602/edificio-hotel-en-venta-en-marbella-malaga",
+   "zone": "marbella",
+   "prix": 990000,
+   "ch": 10,
+   "unites": null,
+   "sdb": 3,
+   "m2": 297,
+   "licence": "annoncee",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 10 chambres, Marbella",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     990000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-bce2ec5a-d2c1-457a-8b6e-b8abc4e4a3fe",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/cruz-de-humilladero/malaga-capital/bce2ec5a-d2c1-457a-8b6e-b8abc4e4a3fe/d",
+   "zone": "malaga",
+   "prix": 965000,
+   "ch": 8,
+   "unites": null,
+   "sdb": 4,
+   "m2": 270,
+   "licence": "annoncee",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 8 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     965000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-d97e46c2-d5f3-4c35-9bc0-a1551cd4e056",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/torrequebrada/benalmadena/d97e46c2-d5f3-4c35-9bc0-a1551cd4e056/d",
+   "zone": "benalmadena",
+   "prix": 2100000,
+   "ch": 9,
+   "unites": 7,
+   "sdb": null,
+   "m2": 727,
+   "licence": "annoncee",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Appartements touristiques, 7 logements, Benalmádena",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2100000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-eb9c3207-7edd-4878-84a0-b9dc9889496c",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/benamara-atalaya/estepona/eb9c3207-7edd-4878-84a0-b9dc9889496c/d",
+   "zone": "estepona",
+   "prix": 1995000,
+   "ch": 13,
+   "unites": null,
+   "sdb": 13,
+   "m2": 1100,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 13 chambres, Estepona",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1995000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-67524782544",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-estepona-67524782544_106500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-ed6e16cd-3254-4eee-a848-4d33123671d5",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/calle-orquidea-6-29640-fuengirola-espana/torreblanca-del-sol/fuengirola/ed6e16cd-3254-4eee-a848-4d33123671d5/d",
+   "zone": "fuengirola",
+   "prix": 1650000,
+   "ch": 13,
+   "unites": null,
+   "sdb": 13,
+   "m2": 605,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 13 chambres, Fuengirola",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1650000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "thinkspain-9879721",
+     "site": "thinkSPAIN",
+     "url": "https://www.thinkspain.com/es/venta-viviendas/9879721"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-f97a5032-4111-4200-8dde-7ddb62517830",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/estepona-pueblo/estepona/f97a5032-4111-4200-8dde-7ddb62517830/d",
+   "zone": "estepona",
+   "prix": 1590000,
+   "ch": null,
+   "unites": null,
+   "sdb": 5,
+   "m2": 233,
+   "licence": "annoncee",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 233 m², Estepona",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1590000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-61763460087",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-mijas_las_lagunas29651-61763460087_106400/",
+   "zone": "mijas",
+   "prix": 1800000,
+   "ch": 16,
+   "unites": 9,
+   "sdb": 11,
+   "m2": 570,
+   "licence": "annoncee",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Appartements touristiques, 9 logements, Mijas",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1800000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-68334807658",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-mijas_las_lagunas29651-68334807658_532464/"
+    }
+   ]
+  },
+  {
+   "id": "pisos-67519800478",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-centro_historico_la_merced29008-67519800478_996666/",
+   "zone": "malaga",
+   "prix": 2400000,
+   "ch": 9,
+   "unites": null,
+   "sdb": 9,
+   "m2": 433,
+   "licence": "annoncee",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 9 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2400000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-10218693",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/10218693",
+   "zone": "fuengirola",
+   "prix": 2500000,
+   "ch": 19,
+   "unites": null,
+   "sdb": 10,
+   "m2": 635,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 19 chambres, Fuengirola",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2500000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-6382139",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/6382139",
+   "zone": "malaga",
+   "prix": 1650000,
+   "ch": 7,
+   "unites": null,
+   "sdb": 7,
+   "m2": 463,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 7 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1650000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-9807182",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/9807182",
+   "zone": "sanpedro",
+   "prix": 1700000,
+   "ch": 9,
+   "unites": null,
+   "sdb": 9,
+   "m2": 380,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 9 chambres, San Pedro de Alcántara",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1700000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-0add21d5-8c1b-45bf-9e99-3cfb3e1357ee",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/calle-malasana-10/centro/malaga-capital/0add21d5-8c1b-45bf-9e99-3cfb3e1357ee/d",
+   "zone": "malaga",
+   "prix": 1300000,
+   "ch": 8,
+   "unites": null,
+   "sdb": 5,
+   "m2": 400,
+   "licence": "annoncee",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 8 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1300000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-183f2d30-267c-4a51-8d2b-599078c65037",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/pasaje-de-clemens/centro/malaga-capital/183f2d30-267c-4a51-8d2b-599078c65037/d",
+   "zone": "malaga",
+   "prix": 1350000,
+   "ch": null,
+   "unites": null,
+   "sdb": 4,
+   "m2": 214,
+   "licence": "annoncee",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 214 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1350000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-66711512875",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-la_victoria_conde_urena29012-66711512875_100500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-2306e5ee-b173-4add-bb82-994aa902d967",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/costa-de-la-carihuela/la-carihuela-los-nidos/torremolinos/2306e5ee-b173-4add-bb82-994aa902d967/d",
+   "zone": "torremolinos",
+   "prix": 1300000,
+   "ch": 12,
+   "unites": null,
+   "sdb": 12,
+   "m2": 180,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 12 chambres, Torremolinos",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1300000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-51fc4711-e841-4ad0-b6f6-263571d8dd57",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/calle-maestro-pablo-luna-16/bailen-miraflores/malaga-capital/51fc4711-e841-4ad0-b6f6-263571d8dd57/d",
+   "zone": "malaga",
+   "prix": 1300000,
+   "ch": 7,
+   "unites": null,
+   "sdb": 7,
+   "m2": 424,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 7 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1300000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-67571382456",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-nueva_malaga_miraflores29010-67571382456_106500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-9fd5d79a-e3f7-427a-9317-c3a44dfe09f6",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/9fd5d79a-e3f7-427a-9317-c3a44dfe09f6/d",
+   "zone": "malaga",
+   "prix": 1700000,
+   "ch": 10,
+   "unites": null,
+   "sdb": 7,
+   "m2": 414,
+   "licence": "annoncee",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 10 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1700000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-ccf83386-cfd7-47e2-8ced-657a91efb25e",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/ccf83386-cfd7-47e2-8ced-657a91efb25e/d",
+   "zone": "malaga",
+   "prix": 1150000,
+   "ch": 5,
+   "unites": null,
+   "sdb": 3,
+   "m2": 330,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 5 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1150000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-63357598636",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-malaga_capital_centro-63357598636_104700/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-dc6ac62f-5df7-4463-9d99-f589995f1b74",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/de-juan-sebastian-elcano/este/malaga-capital/dc6ac62f-5df7-4463-9d99-f589995f1b74/d",
+   "zone": "malaga",
+   "prix": 950000,
+   "ch": 5,
+   "unites": null,
+   "sdb": 4,
+   "m2": 391,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": true,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 5 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     950000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "habitaclia-ddae5097-e85a-4ab2-a4ab-d6761a1e6e10",
+     "site": "Habitaclia",
+     "url": "https://www.habitaclia.com/comprar/inversion/avenida-juan-sebastian-elcano/este/malaga-capital/ddae5097-e85a-4ab2-a4ab-d6761a1e6e10/d"
+    },
+    {
+     "id": "pisos-66723021471",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-bellavista_el_morlaco29017-66723021471_100500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-dfbea891-2104-4fd4-821f-dfb783e0144b",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/calle-altozano/centro/malaga-capital/dfbea891-2104-4fd4-821f-dfb783e0144b/d",
+   "zone": "malaga",
+   "prix": 1550000,
+   "ch": null,
+   "unites": null,
+   "sdb": 4,
+   "m2": 248,
+   "licence": "annoncee",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 248 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1550000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-35876848003",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-la_victoria_conde_urena29013-35876848003_100500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-f2f8cb8c-0c22-4d34-b268-78ffc05eb07c",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/f2f8cb8c-0c22-4d34-b268-78ffc05eb07c/d",
+   "zone": "malaga",
+   "prix": 999000,
+   "ch": 8,
+   "unites": null,
+   "sdb": 6,
+   "m2": 358,
+   "licence": "encours",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 8 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     999000
+    ]
+   ]
+  },
+  {
+   "id": "oi-50575",
+   "site": "Oi Real Estate",
+   "url": "https://www.oirealestate.net/propiedad/50575/complejo-de-apartamentos-en-venta-edificio-en-venta-en-fuengirola-malaga",
+   "zone": "fuengirola",
+   "prix": 990000,
+   "ch": 10,
+   "unites": null,
+   "sdb": 10,
+   "m2": 315,
+   "licence": "annoncee",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 10 chambres, Fuengirola",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     990000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-65062376312",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-huelin_la_princesa_jardin_de_la_abadia29002-65062376312_106100/",
+   "zone": "malaga",
+   "prix": 890000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 250,
+   "licence": "annoncee",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 250 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     890000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-10227983",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/10227983",
+   "zone": "mijas",
+   "prix": 2000000,
+   "ch": 20,
+   "unites": null,
+   "sdb": 20,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": true,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 20 chambres, Mijas",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2000000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-8895310",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/8895310",
+   "zone": "fuengirola",
+   "prix": 1800000,
+   "ch": 10,
+   "unites": null,
+   "sdb": null,
+   "m2": 1100,
+   "licence": "encours",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 10 chambres, Fuengirola",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1800000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-1dfe4f2f-3b07-409a-be77-089d6e78d08a",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/misericordia/marbella-centro/marbella/1dfe4f2f-3b07-409a-be77-089d6e78d08a/d",
+   "zone": "marbella",
+   "prix": 2100000,
+   "ch": null,
+   "unites": null,
+   "sdb": 5,
+   "m2": 224,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 224 m², Marbella",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2100000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-68353068007",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-casco_antiguo_barrio29601-68353068007_100500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-24e1d83c-7adb-441d-8cd6-19b1cd55e36c",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/torremolinos/24e1d83c-7adb-441d-8cd6-19b1cd55e36c/d",
+   "zone": "torremolinos",
+   "prix": 1169000,
+   "ch": 7,
+   "unites": null,
+   "sdb": 5,
+   "m2": 168,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 7 chambres, Torremolinos",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1169000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-70041573961",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-torremolinos_centro-70041573961_106000/"
+    },
+    {
+     "id": "habitaclia-60dc2837-3f05-4318-ab31-f034fe0f4460",
+     "site": "Habitaclia",
+     "url": "https://www.habitaclia.com/comprar/inversion/calle-dr-jimenez-encina/centro/torremolinos/60dc2837-3f05-4318-ab31-f034fe0f4460/d"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-2a15c809-1088-4878-9296-cd486a923b1c",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/san-pedro-de-alcantara/marbella/2a15c809-1088-4878-9296-cd486a923b1c/d",
+   "zone": "sanpedro",
+   "prix": 740000,
+   "ch": null,
+   "unites": null,
+   "sdb": 3,
+   "m2": 189,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 189 m², San Pedro de Alcántara",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     740000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-68403013263",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-san_pedro_pueblo29670-68403013263_100500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-5a48649b-36f2-4f19-9d0c-c3785cef8d9a",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/puerto-deportivo/fuengirola/5a48649b-36f2-4f19-9d0c-c3785cef8d9a/d",
+   "zone": "fuengirola",
+   "prix": 1040000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 570,
+   "licence": "sans",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 570 m², Fuengirola",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1040000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-61e932fe-4a46-4a49-a8ac-98ca32afe4ea",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/la-carihuela-los-nidos/torremolinos/61e932fe-4a46-4a49-a8ac-98ca32afe4ea/d",
+   "zone": "torremolinos",
+   "prix": 991000,
+   "ch": null,
+   "unites": null,
+   "sdb": 4,
+   "m2": 220,
+   "licence": "annoncee",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 220 m², Torremolinos",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     991000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-6a0938ea-665d-4f99-bc45-440a05b05414",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/puerto-de-la-torre-atabal/malaga-capital/6a0938ea-665d-4f99-bc45-440a05b05414/d",
+   "zone": "malaga",
+   "prix": 1005000,
+   "ch": 12,
+   "unites": null,
+   "sdb": 4,
+   "m2": 624,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 12 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1005000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-50860486150",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-el_atabal_el_chaparral_los_morales29190-50860486150_109300/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-6ffa9ffd-7026-409a-b7aa-3620ee171559",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/san-pedro-de-alcantara/marbella/6ffa9ffd-7026-409a-b7aa-3620ee171559/d",
+   "zone": "sanpedro",
+   "prix": 1500000,
+   "ch": 11,
+   "unites": null,
+   "sdb": 10,
+   "m2": 395,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 11 chambres, San Pedro de Alcántara",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1500000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-9411490e-8f82-4fce-850a-8f533880767e",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/camino-de-los-almendrales-105/centro/malaga-capital/9411490e-8f82-4fce-850a-8f533880767e/d",
+   "zone": "malaga",
+   "prix": 1200000,
+   "ch": 6,
+   "unites": null,
+   "sdb": 3,
+   "m2": 347,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 6 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1200000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-95d3f917-cbab-499c-8721-1b3a37263adc",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/95d3f917-cbab-499c-8721-1b3a37263adc/d",
+   "zone": "malaga",
+   "prix": 1635000,
+   "ch": 6,
+   "unites": null,
+   "sdb": 6,
+   "m2": 295,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 6 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1635000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-9df91777-c413-4221-a7e4-b4b83fa05190",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/9df91777-c413-4221-a7e4-b4b83fa05190/d",
+   "zone": "malaga",
+   "prix": 750000,
+   "ch": 7,
+   "unites": null,
+   "sdb": 4,
+   "m2": 210,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 7 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     750000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-a8bfe274-b15d-4bf2-aedc-dabe709e91d2",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/calle-vargas-ponce/carretera-de-cadiz/malaga-capital/a8bfe274-b15d-4bf2-aedc-dabe709e91d2/d",
+   "zone": "malaga",
+   "prix": 910000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 195,
+   "licence": "encours",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 195 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     910000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-bb444799-eec8-46f1-845d-6ead76b8dc1b",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/bb444799-eec8-46f1-845d-6ead76b8dc1b/d",
+   "zone": "malaga",
+   "prix": 875000,
+   "ch": 8,
+   "unites": null,
+   "sdb": 3,
+   "m2": 306,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 8 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     875000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-69196106941",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-capuchinos_la_goleta_el_molinillo_segalerva29013-69196106941_100500/"
+    },
+    {
+     "id": "pisos-69258994296",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-huerta_nueva_jardin_de_malaga29013-69258994296_102100/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-be7e8d0b-d3db-4151-8a0d-224d41609e77",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/carretera-de-cadiz/malaga-capital/be7e8d0b-d3db-4151-8a0d-224d41609e77/d",
+   "zone": "malaga",
+   "prix": 1800000,
+   "ch": null,
+   "unites": null,
+   "sdb": 7,
+   "m2": 352,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 352 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1800000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "habitaclia-2f17e6bb-e0e1-4c1e-8053-8cb5e72a53e9",
+     "site": "Habitaclia",
+     "url": "https://www.habitaclia.com/comprar/inversion/juan-del-encina/centro/malaga-capital/2f17e6bb-e0e1-4c1e-8053-8cb5e72a53e9/d"
+    },
+    {
+     "id": "pisos-69255188638",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-capuchinos_la_goleta_el_molinillo_segalerva29013-69255188638_108500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-c7db6857-d32a-43ba-acbf-41cac28648a4",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/los-ficus/ciudad-jardin/malaga-capital/c7db6857-d32a-43ba-acbf-41cac28648a4/d",
+   "zone": "malaga",
+   "prix": 330000,
+   "ch": 6,
+   "unites": null,
+   "sdb": 6,
+   "m2": 235,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": true,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 6 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     330000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-ec587176-00d1-4d91-ade2-5047ff4ae557",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/ec587176-00d1-4d91-ade2-5047ff4ae557/d",
+   "zone": "malaga",
+   "prix": 1380000,
+   "ch": null,
+   "unites": null,
+   "sdb": 5,
+   "m2": 447,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 447 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1380000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-70022323638",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-capuchinos_la_goleta_el_molinillo_segalerva29008-70022323638_108700/"
+    },
+    {
+     "id": "pisos-70075761376",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-centro_historico_la_merced29008-70075761376_108700/"
+    }
+   ]
+  },
+  {
+   "id": "oi-50618",
+   "site": "Oi Real Estate",
+   "url": "https://www.oirealestate.net/propiedad/50618/edificio-hotel-en-venta-en-san-pedro-de-alcantara-marbella-malaga",
+   "zone": "sanpedro",
+   "prix": 1290000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 240,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": true,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 240 m², San Pedro de Alcántara",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1290000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-48414600010",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-la_victoria_conde_urena29012-48414600010_109300/",
+   "zone": "malaga",
+   "prix": 890000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 240,
+   "licence": "encours",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 240 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     890000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "habitaclia-abc781d8-b256-40bb-97d1-e107436a4b5c",
+     "site": "Habitaclia",
+     "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/abc781d8-b256-40bb-97d1-e107436a4b5c/d"
+    }
+   ]
+  },
+  {
+   "id": "pisos-58419066330",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-huelin_la_princesa_jardin_de_la_abadia29003-58419066330_500525/",
+   "zone": "malaga",
+   "prix": 1060500,
+   "ch": 11,
+   "unites": null,
+   "sdb": 11,
+   "m2": 317,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 11 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1060500
+    ]
+   ]
+  },
+  {
+   "id": "pisos-58422831306",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-playa_bajadilla_puertos29601-58422831306_106600/",
+   "zone": "marbella",
+   "prix": 875000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 185,
+   "licence": "annoncee",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 185 m², Marbella",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     875000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-65014972095",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-torremolinos_centro-65014972095_106100/",
+   "zone": "torremolinos",
+   "prix": 1750000,
+   "ch": 20,
+   "unites": null,
+   "sdb": null,
+   "m2": 800,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 20 chambres, Torremolinos",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1750000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-67548419753",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-san_pedro_pueblo29670-67548419753_106500/",
+   "zone": "sanpedro",
+   "prix": 730000,
+   "ch": null,
+   "unites": null,
+   "sdb": 1,
+   "m2": 600,
+   "licence": "annoncee",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": true,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 600 m², San Pedro de Alcántara",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     730000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-69261565678",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-campanillas_distrito29004-69261565678_500825/",
+   "zone": "malaga",
+   "prix": 930000,
+   "ch": 8,
+   "unites": null,
+   "sdb": 8,
+   "m2": 240,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 8 chambres, Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     930000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-70092331651",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-san_pedro_pueblo29670-70092331651_106400/",
+   "zone": "sanpedro",
+   "prix": 740000,
+   "ch": 5,
+   "unites": null,
+   "sdb": 3,
+   "m2": 254,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 5 chambres, San Pedro de Alcántara",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     740000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-10298089",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/10298089",
+   "zone": "torremolinos",
+   "prix": 250000,
+   "ch": 18,
+   "unites": null,
+   "sdb": 8,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": true,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 18 chambres, Torremolinos",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     250000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-8855564",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/8855564",
+   "zone": "marbella",
+   "prix": 1950000,
+   "ch": 9,
+   "unites": null,
+   "sdb": null,
+   "m2": 500,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 9 chambres, Marbella",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1950000
+    ]
+   ]
+  },
+  {
+   "id": "thinkspain-9826832",
+   "site": "thinkSPAIN",
+   "url": "https://www.thinkspain.com/es/venta-viviendas/9826832",
+   "zone": "benahavis",
+   "prix": 1995000,
+   "ch": 9,
+   "unites": null,
+   "sdb": 11,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 9 chambres, Benahavís",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1995000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "thinkspain-9888114",
+     "site": "thinkSPAIN",
+     "url": "https://www.thinkspain.com/es/venta-viviendas/9888114"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-12be6de4-3153-42a1-bc20-fc6b76c83218",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/12be6de4-3153-42a1-bc20-fc6b76c83218/d",
+   "zone": "malaga",
+   "prix": 990000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 304,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 304 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     990000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-17c42a48-c568-4da3-9aaa-2f155a5a63d6",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/torremolinos/17c42a48-c568-4da3-9aaa-2f155a5a63d6/d",
+   "zone": "torremolinos",
+   "prix": 1850000,
+   "ch": null,
+   "unites": 7,
+   "sdb": null,
+   "m2": 500,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Appartements touristiques, 7 logements, Torremolinos",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1850000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-18da5e70-b582-4c12-8acc-35b0d9fc59c8",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/calle-martinez-campos/centro/malaga-capital/18da5e70-b582-4c12-8acc-35b0d9fc59c8/d",
+   "zone": "malaga",
+   "prix": 2300000,
+   "ch": null,
+   "unites": null,
+   "sdb": 11,
+   "m2": 500,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 500 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2300000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-4075d447-7346-4bf7-b2ad-68ed711ffa87",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/4075d447-7346-4bf7-b2ad-68ed711ffa87/d",
+   "zone": "malaga",
+   "prix": 1790000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 520,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 520 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1790000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-57546448288",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-la_victoria_conde_urena29012-57546448288_100500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-5e91efbd-e8f8-4987-a97d-48fc0caff1e8",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/marbella-centro/marbella/5e91efbd-e8f8-4987-a97d-48fc0caff1e8/d",
+   "zone": "marbella",
+   "prix": 1260000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 220,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 220 m², Marbella",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1260000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-604438da-6fe9-46a4-9791-3d2e747926f3",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/marbella-centro/marbella/604438da-6fe9-46a4-9791-3d2e747926f3/d",
+   "zone": "marbella",
+   "prix": 2100000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 421,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 421 m², Marbella",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2100000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "habitaclia-a78e3c4c-6b59-4163-a94e-11d4c61f8618",
+     "site": "Habitaclia",
+     "url": "https://www.habitaclia.com/comprar/inversion/marbella-centro/marbella/a78e3c4c-6b59-4163-a94e-11d4c61f8618/d"
+    },
+    {
+     "id": "pisos-63412718901",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-casco_antiguo_barrio-63412718901_100500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-7339a376-64e0-41d5-8ba4-1f37678edc2b",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/7339a376-64e0-41d5-8ba4-1f37678edc2b/d",
+   "zone": "malaga",
+   "prix": 1380000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 304,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 304 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1380000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-79051028-e347-4820-b345-10381ed351f7",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/torremolinos/79051028-e347-4820-b345-10381ed351f7/d",
+   "zone": "torremolinos",
+   "prix": 679800,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 222,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 222 m², Torremolinos",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     679800
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-65065146565",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-torremolinos_centro-65065146565_100500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-9a879d17-5b77-46a7-95ad-8ff3a929750c",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/9a879d17-5b77-46a7-95ad-8ff3a929750c/d",
+   "zone": "malaga",
+   "prix": 1350000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 527,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 527 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1350000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-58367777263",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-la_trinidad_marmoles_perchel_norte29009-58367777263_100500/"
+    },
+    {
+     "id": "pisos-65910524138",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-malaga_capital_zona_urbana-65910524138_106100/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-9c7038f7-bb63-42f1-9bb3-79cf2655f2af",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/calle-palangreros/puerto-deportivo/fuengirola/9c7038f7-bb63-42f1-9bb3-79cf2655f2af/d",
+   "zone": "fuengirola",
+   "prix": 2325000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 500,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 500 m², Fuengirola",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2325000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-a02b0eb9-9b93-429e-bb1f-edc7631c31cf",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/doctor-jimenez-encina/centro/torremolinos/a02b0eb9-9b93-429e-bb1f-edc7631c31cf/d",
+   "zone": "torremolinos",
+   "prix": 1169000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 412,
+   "licence": "encours",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 412 m², Torremolinos",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1169000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-ab924730-e192-48e0-ba68-1c0d904b1d9c",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/carretera-de-cadiz/malaga-capital/ab924730-e192-48e0-ba68-1c0d904b1d9c/d",
+   "zone": "malaga",
+   "prix": 1000000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 220,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 220 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1000000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-48362813920",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-huelin_la_princesa_jardin_de_la_abadia29002-48362813920_108500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-ae3d0442-82bd-4de3-8ff8-c0956f517dc3",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/nueva-andalucia/marbella/ae3d0442-82bd-4de3-8ff8-c0956f517dc3/d",
+   "zone": "marbella",
+   "prix": 450000,
+   "ch": 6,
+   "unites": null,
+   "sdb": null,
+   "m2": 9062,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 6 chambres, Marbella",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     450000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-c522c5c0-88df-42be-bd69-7d18c047fd72",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/puerto-deportivo/fuengirola/c522c5c0-88df-42be-bd69-7d18c047fd72/d",
+   "zone": "fuengirola",
+   "prix": 1000000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 315,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 315 m², Fuengirola",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1000000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-cda74b1f-1974-43f6-8c82-e9d6bd00d8e3",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/calle-del-cristo-de-la-epidemia/centro/malaga-capital/cda74b1f-1974-43f6-8c82-e9d6bd00d8e3/d",
+   "zone": "malaga",
+   "prix": 995980,
+   "ch": null,
+   "unites": null,
+   "sdb": 3,
+   "m2": 190,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 190 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     995980
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-68433258623",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-el_ejido_cristo_de_la_epidemia_olletas_san_miguel2-68433258623_100500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-d26ac6db-a8d0-4f68-960b-9062fe60b74e",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/d26ac6db-a8d0-4f68-960b-9062fe60b74e/d",
+   "zone": "malaga",
+   "prix": 1850000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 463,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 463 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1850000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-65868148642",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-centro_historico_la_merced29012-65868148642_100500/"
+    },
+    {
+     "id": "pisos-65908631029",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-malaga_capital_zona_urbana-65908631029_106100/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-de4bf47f-fec4-4c1e-9495-d31c53a1250a",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/de4bf47f-fec4-4c1e-9495-d31c53a1250a/d",
+   "zone": "malaga",
+   "prix": 1150000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 254,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 254 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1150000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-e1d5f188-4200-489a-b217-a65a275ba542",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/campo-de-mijas/mijas/e1d5f188-4200-489a-b217-a65a275ba542/d",
+   "zone": "mijas",
+   "prix": 800000,
+   "ch": null,
+   "unites": null,
+   "sdb": 3,
+   "m2": 600,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": true,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 600 m², Mijas",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     800000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-e5d9570c-400d-4c4c-a82c-e882f8ffc703",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/marbella-centro/marbella/e5d9570c-400d-4c4c-a82c-e882f8ffc703/d",
+   "zone": "marbella",
+   "prix": 850000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 176,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 176 m², Marbella",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     850000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-65883135760",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-casco_antiguo_barrio29601-65883135760_102100/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-fed4aa9f-73f2-4658-8fc4-c82438326851",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/estepona-pueblo/estepona/fed4aa9f-73f2-4658-8fc4-c82438326851/d",
+   "zone": "estepona",
+   "prix": 1149000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 250,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 250 m², Estepona",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1149000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-57538425756",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-centro_casco_antiguo-57538425756_106000/"
+    }
+   ]
+  },
+  {
+   "id": "pisos-55047517724",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-mijas_costa_la_cala_de_mijas-55047517724_100500/",
+   "zone": "mijas",
+   "prix": 1920000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 265,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 265 m², Mijas",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1920000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-59197372061",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-torremolinos_centro-59197372061_106000/",
+   "zone": "torremolinos",
+   "prix": 525000,
+   "ch": null,
+   "unites": null,
+   "sdb": 3,
+   "m2": 196,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 196 m², Torremolinos",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     525000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "habitaclia-dc535423-c989-4617-a21a-a20350c4d340",
+     "site": "Habitaclia",
+     "url": "https://www.habitaclia.com/comprar/inversion/europa/centro/torremolinos/dc535423-c989-4617-a21a-a20350c4d340/d"
+    }
+   ]
+  },
+  {
+   "id": "pisos-60840666376",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-el_paraiso_atalaya_benamara-60840666376_108900/",
+   "zone": "estepona",
+   "prix": 1175000,
+   "ch": null,
+   "unites": null,
+   "sdb": 3,
+   "m2": 516,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 516 m², Estepona",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1175000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-62503002615",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-churriana_el_pizarrillo_la_noria_guadalsol29004-62503002615_102100/",
+   "zone": "malaga",
+   "prix": 2435000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 418,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 418 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2435000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-62578522292",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-torremolinos_centro-62578522292_100500/",
+   "zone": "torremolinos",
+   "prix": 779000,
+   "ch": null,
+   "unites": null,
+   "sdb": 1,
+   "m2": 216,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 216 m², Torremolinos",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     779000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-68430301418",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-torremolinos-68430301418_106100/"
+    },
+    {
+     "id": "habitaclia-7d0160ad-47e6-4c49-9a47-e9433348fb8e",
+     "site": "Habitaclia",
+     "url": "https://www.habitaclia.com/comprar/inversion/centro/torremolinos/7d0160ad-47e6-4c49-9a47-e9433348fb8e/d"
+    }
+   ]
+  },
+  {
+   "id": "pisos-63353388715",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-la_victoria_conde_urena29013-63353388715_106400/",
+   "zone": "malaga",
+   "prix": 1300000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 330,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 330 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1300000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-65089345812",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-puerto_deportivo-65089345812_106100/",
+   "zone": "fuengirola",
+   "prix": 675000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 217,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 217 m², Fuengirola",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     675000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-65839560026",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-torremolinos-65839560026_106100/",
+   "zone": "torremolinos",
+   "prix": 1800000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 800,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, 800 m², Torremolinos",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1800000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-66719483538",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-la_carihuela-66719483538_100500/",
+   "zone": "torremolinos",
+   "prix": 1099000,
+   "ch": null,
+   "unites": null,
+   "sdb": 4,
+   "m2": 280,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 280 m², Torremolinos",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1099000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-68350038684",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-puerto_deportivo-68350038684_100500/",
+   "zone": "fuengirola",
+   "prix": 920000,
+   "ch": null,
+   "unites": null,
+   "sdb": 1,
+   "m2": 202,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 202 m², Fuengirola",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     920000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-69195605690",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-el_ejido_cristo_de_la_epidemia_olletas_san_miguel2-69195605690_106100/",
+   "zone": "malaga",
+   "prix": 595000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 185,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 185 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     595000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-69196907256",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-capuchinos_la_goleta_el_molinillo_segalerva29013-69196907256_108900/",
+   "zone": "malaga",
+   "prix": 790000,
+   "ch": null,
+   "unites": null,
+   "sdb": 3,
+   "m2": 387,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 387 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     790000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-69223061406",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-san_pedro_de_alcantara_guadalmina-69223061406_106400/",
+   "zone": "sanpedro",
+   "prix": 2100000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 531,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 531 m², San Pedro de Alcántara",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2100000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-70064723051",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-san_pedro_de_alcantara_guadalmina-70064723051_106400/"
+    }
+   ]
+  },
+  {
+   "id": "pisos-70022563733",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-fuengirola-70022563733_106400/",
+   "zone": "fuengirola",
+   "prix": 1700000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 535,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 535 m², Fuengirola",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1700000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-70041244495",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-mijas_las_lagunas-70041244495_100500/",
+   "zone": "mijas",
+   "prix": 790000,
+   "ch": null,
+   "unites": null,
+   "sdb": 2,
+   "m2": 458,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 458 m², Mijas",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     790000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-70077199165",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-benalmadena_arroyo_de_la_miel29631-70077199165_107700/",
+   "zone": "benalmadena",
+   "prix": 950000,
+   "ch": null,
+   "unites": null,
+   "sdb": 2,
+   "m2": 544,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 544 m², Benalmádena",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     950000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-70088080711",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-puerto_marina29630-70088080711_106100/",
+   "zone": "benalmadena",
+   "prix": 1200000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 257,
+   "licence": "encours",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 257 m², Benalmádena",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1200000
+    ]
+   ]
+  },
+  {
+   "id": "traspasobar-25276",
+   "site": "Traspasobar",
+   "url": "https://www.traspasobar.com/anuncio/malaga/traspaso-hostal-25276.html",
+   "zone": "marbella",
+   "prix": 80000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": null,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "hebergement",
+   "projet": false,
+   "bail": true,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Hôtel ou hostal, Marbella",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     80000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-0f14669b-f7e7-428c-8230-4404f7b2f8b7",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/cruz-de-humilladero/malaga-capital/0f14669b-f7e7-428c-8230-4404f7b2f8b7/d",
+   "zone": "malaga",
+   "prix": 1200000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 540,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 540 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1200000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-60911181920",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-la_union_cruz_del_humilladero_los_tilos29006-60911181920_105600/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-182dcfd1-d4ba-48f8-976c-4f582c018b74",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/del-doctor-jimenez-encina/centro/torremolinos/182dcfd1-d4ba-48f8-976c-4f582c018b74/d",
+   "zone": "torremolinos",
+   "prix": 1139000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 612,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 612 m², Torremolinos",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1139000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-2e23a369-4a61-417a-98a1-d204f5011ae1",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/2e23a369-4a61-417a-98a1-d204f5011ae1/d",
+   "zone": "malaga",
+   "prix": 530000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 215,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 215 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     530000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "habitaclia-a36f75bd-6e44-42fc-99da-9877cf3a2df1",
+     "site": "Habitaclia",
+     "url": "https://www.habitaclia.com/comprar/inversion/cruz-verde/centro/malaga-capital/a36f75bd-6e44-42fc-99da-9877cf3a2df1/d"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-3156ffc2-f854-4ed4-9591-cc82caeaa667",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/san-pedro-de-alcantara/marbella/3156ffc2-f854-4ed4-9591-cc82caeaa667/d",
+   "zone": "sanpedro",
+   "prix": 1380000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 250,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 250 m², San Pedro de Alcántara",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1380000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "habitaclia-b75d2b60-d572-40ee-801f-66921a724dac",
+     "site": "Habitaclia",
+     "url": "https://www.habitaclia.com/comprar/inversion/calle-juan-ramon-jimenez-64/san-pedro-de-alcantara/marbella/b75d2b60-d572-40ee-801f-66921a724dac/d"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-319d6155-82b2-4a58-acfd-19166db74773",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/bailen-miraflores/malaga-capital/319d6155-82b2-4a58-acfd-19166db74773/d",
+   "zone": "malaga",
+   "prix": 1697000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 500,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 500 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1697000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-65909178838",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-malaga_capital_zona_urbana-65909178838_106100/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-4370af52-0ba2-4a87-970a-f7940bd5bcf8",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/ciudad-jardin/malaga-capital/4370af52-0ba2-4a87-970a-f7940bd5bcf8/d",
+   "zone": "malaga",
+   "prix": 318000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 426,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": true,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 426 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     318000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "habitaclia-769283b6-2d40-4ad6-9d24-dd1d70c2d183",
+     "site": "Habitaclia",
+     "url": "https://www.habitaclia.com/comprar/inversion/ciudad-jardin/malaga-capital/769283b6-2d40-4ad6-9d24-dd1d70c2d183/d"
+    },
+    {
+     "id": "pisos-65893585788",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-malaga_capital_zona_urbana-65893585788_106100/"
+    },
+    {
+     "id": "pisos-65920780101",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-malaga_capital_zona_urbana-65920780101_106100/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-5876d7ae-c18d-4db8-9ce0-f37dfa551396",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/5876d7ae-c18d-4db8-9ce0-f37dfa551396/d",
+   "zone": "malaga",
+   "prix": 1200000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 600,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 600 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1200000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-51746509060",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-malaga_capital_zona_urbana-51746509060_103600/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-5cb53cb8-c242-4fb7-922c-12fcbece7ccd",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/5cb53cb8-c242-4fb7-922c-12fcbece7ccd/d",
+   "zone": "malaga",
+   "prix": 2500000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 400,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 400 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2500000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-893b861d-ac87-4ed0-a02d-becda99e14ba",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/cruz-de-humilladero/malaga-capital/893b861d-ac87-4ed0-a02d-becda99e14ba/d",
+   "zone": "malaga",
+   "prix": 1200000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 500,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 500 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1200000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-59222034838",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-la_union_cruz_del_humilladero_los_tilos29006-59222034838_108500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-8a3e7423-e0c4-4266-b000-a084023c845f",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/las-chapas-el-rosario/marbella/8a3e7423-e0c4-4266-b000-a084023c845f/d",
+   "zone": "marbella",
+   "prix": 1600000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 702,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 702 m², Marbella",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1600000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-916b10c2-cf71-4604-87e7-fd04717833a2",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/la-cala-mijas/mijas/916b10c2-cf71-4604-87e7-fd04717833a2/d",
+   "zone": "mijas",
+   "prix": 1599000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 230,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 230 m², Mijas",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1599000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-b07b3104-77cf-4f02-b46f-7aa3c98dc2da",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/benamara-atalaya/estepona/b07b3104-77cf-4f02-b46f-7aa3c98dc2da/d",
+   "zone": "estepona",
+   "prix": 2050000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 500,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 500 m², Estepona",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2050000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-64248901953",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-el_paraiso_atalaya_benamara-64248901953_109300/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-bd26a8ec-5217-42de-8f75-45780c03d443",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/alonso-de-cardenas-8/cruz-de-humilladero/malaga-capital/bd26a8ec-5217-42de-8f75-45780c03d443/d",
+   "zone": "malaga",
+   "prix": 1395000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 388,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 388 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1395000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-65900159375",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-portada_alta_camino_de_antequera29010-65900159375_100500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-c957201e-b4dd-48cd-b6b2-4845d6d12035",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/las-lagunas/mijas/c957201e-b4dd-48cd-b6b2-4845d6d12035/d",
+   "zone": "mijas",
+   "prix": 899000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 208,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 208 m², Mijas",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     899000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-70080008032",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-mijas_las_lagunas29651-70080008032_106100/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-d68fc2df-da56-410e-bf5a-3935a75150d7",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/avenida-condes-de-san-isidro-fuengirola-spain/puerto-deportivo/fuengirola/d68fc2df-da56-410e-bf5a-3935a75150d7/d",
+   "zone": "fuengirola",
+   "prix": 990000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 428,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 428 m², Fuengirola",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     990000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-dcb1ad5b-8882-45e2-8370-e888d12baee7",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/calle-martinez-campos-18/centro/malaga-capital/dcb1ad5b-8882-45e2-8370-e888d12baee7/d",
+   "zone": "malaga",
+   "prix": 1000000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 440,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 440 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1000000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-eb838f7e-9f1d-4d9e-9552-9d1f37bd467e",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/centro/malaga-capital/eb838f7e-9f1d-4d9e-9552-9d1f37bd467e/d",
+   "zone": "malaga",
+   "prix": 1150000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 186,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 186 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1150000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-edb31b23-574c-444c-abbc-7ac6d4998ed3",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/calle-canadas-19-mijas-spain-19/las-lagunas/mijas/edb31b23-574c-444c-abbc-7ac6d4998ed3/d",
+   "zone": "mijas",
+   "prix": 620000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 390,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 390 m², Mijas",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     620000
+    ]
+   ]
+  },
+  {
+   "id": "habitaclia-eec73962-14b2-45fd-b043-8ed8662b9b77",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/carretera-nacional-n-340/centro/malaga-capital/eec73962-14b2-45fd-b043-8ed8662b9b77/d",
+   "zone": "malaga",
+   "prix": 750000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 350,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 350 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     750000
+    ]
+   ],
+   "aussi": [
+    {
+     "id": "pisos-67519227022",
+     "site": "Pisos.com",
+     "url": "https://www.pisos.com/comprar/edificio-ensanche_centro_puerto29001-67519227022_100500/"
+    }
+   ]
+  },
+  {
+   "id": "habitaclia-f23d4948-496d-4222-9776-c4dad6444863",
+   "site": "Habitaclia",
+   "url": "https://www.habitaclia.com/comprar/inversion/manuel-amaro/teatinos-universidad/malaga-capital/f23d4948-496d-4222-9776-c4dad6444863/d",
+   "zone": "malaga",
+   "prix": 750000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 467,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 467 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     750000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-58402856256",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-benahavis_nucleo-58402856256_106500/",
+   "zone": "benahavis",
+   "prix": 1575000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 550,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 550 m², Benahavís",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1575000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-59216956082",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-la_union_cruz_del_humilladero_los_tilos29006-59216956082_100500/",
+   "zone": "malaga",
+   "prix": 816000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 469,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": true,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 469 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     816000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-60835014641",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-capuchinos_la_goleta_el_molinillo_segalerva29008-60835014641_102100/",
+   "zone": "malaga",
+   "prix": 2200000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 269,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 269 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     2200000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-63377095245",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-la_carihuela-63377095245_516428/",
+   "zone": "torremolinos",
+   "prix": 1500000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 350,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 350 m², Torremolinos",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1500000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-67503011330",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-marbella-67503011330_106500/",
+   "zone": "marbella",
+   "prix": 1380000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 250,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 250 m², Marbella",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1380000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-68344955489",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-mijas_las_lagunas-68344955489_100500/",
+   "zone": "mijas",
+   "prix": 550000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 449,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 449 m², Mijas",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     550000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-68383243659",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-puerto_deportivo-68383243659_106100/",
+   "zone": "fuengirola",
+   "prix": 1050000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 428,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 428 m², Fuengirola",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1050000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-68409449849",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-malaga_capital_zona_urbana-68409449849_106500/",
+   "zone": "malaga",
+   "prix": 750000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 447,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 447 m², Málaga ville",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     750000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-70085664015",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-el_pinillo29620-70085664015_106100/",
+   "zone": "torremolinos",
+   "prix": 777500,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 612,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 612 m², Torremolinos",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     777500
+    ]
+   ]
+  },
+  {
+   "id": "pisos-70089776795",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-benahavis_nucleo-70089776795_108900/",
+   "zone": "benahavis",
+   "prix": 1250000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 700,
+   "licence": "inconnue",
+   "marche": "inconnu",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-30",
+   "nom": "Immeuble, 700 m², Benahavís",
+   "premier": "2026-12-30",
+   "dernier": "2026-12-30",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-30",
+     1250000
+    ]
+   ]
+  }
+ ]
+}

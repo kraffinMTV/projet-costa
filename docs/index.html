@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Projet Costa</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1546a6">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-startup-image" href="ouverture-iphone.png" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)"><meta name="apple-mobile-web-app-title" content="Projet Costa">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icone-180.png"><link rel="icon" href="icone-192.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1630);--ink:light-dark(#10203f,#eaf0ff);--soft:light-dark(#4b5a78,#aebbd8);--rule:light-dark(#d5dced,#2b3a62);--sea:light-dark(#1546a6,#133a8c);--pink:light-dark(#c9185f,#ff7fb0);--pinkbg:light-dark(#fde6ef,#4a1530);--field:light-dark(#fff,#15234a)}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--sea);z-index:3}
+html{-webkit-text-size-adjust:100%}select,input:not([type=range]){-webkit-appearance:none;appearance:none}select{background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-size:6px 6px;background-position:right 18px center,right 12px center;background-repeat:no-repeat;padding-right:32px;text-overflow:ellipsis}
+header{background:var(--sea);color:#fff;padding:calc(14px + env(safe-area-inset-top,0px)) 16px 14px}
+main,header>div{max-width:760px;margin:auto}main{padding:18px 16px}
+h1{font-size:25px;line-height:1.1;margin:0;font-weight:800}h2{font-size:23px;line-height:1.15;margin:0 0 8px;font-weight:800}h3{font-size:19px;line-height:1.2;margin:0;font-weight:800}
+header p{margin:4px 0 0;color:#cfdcff;font-size:15px}p{margin:0 0 12px}.soft{color:var(--soft)}.small{font-size:14px}a{color:inherit;text-underline-offset:3px}
+nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom,0px);z-index:2}
+nav button{border:0;border-radius:0;min-height:60px;padding:4px 2px;gap:4px;font-size:clamp(13px,3.5vw,15px);border-top:3px solid transparent}nav button[aria-current=page]{color:var(--pink);border-top-color:var(--pink)}
+button,.btn{font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-height:46px;padding:8px 14px;border-radius:8px;border:1px solid currentColor;background:none;color:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+button[aria-pressed=true],.pri{background:var(--pink);color:var(--bg);border-color:var(--pink)}
+:focus-visible{outline:3px solid #ff8fbb;outline-offset:2px}
+label{display:block;font-weight:600;font-size:15px}label output{float:right}
+input,select,textarea{width:100%;min-height:46px;font-family:inherit;font-size:16px;line-height:1.4;color:var(--ink);background-color:var(--field);border:1px solid var(--rule);border-radius:8px;padding:8px 10px;margin-top:4px}
+input[type=range]{padding:0;border:0;background:none;accent-color:var(--pink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.stackg{display:grid;gap:12px}
+.bien{border-top:2px solid var(--ink);padding:16px 0 20px}.tag{display:inline-block;background:var(--pink);color:var(--bg);font-weight:700;font-size:14px;padding:2px 8px;border-radius:4px;margin-bottom:6px}
+.flags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0;padding:0;list-style:none}.flags li{font-size:14px;font-weight:600;padding:3px 8px;border-radius:4px;border:1px solid var(--rule)}.flags .bad{background:var(--pinkbg);color:var(--pink);border-color:transparent}
+dl{margin:12px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}dt{font-size:14px;color:var(--soft);line-height:1.25}dd{margin:0;font-weight:800;font-size:19px}
+.sum{background:var(--sea);color:#fff;border-radius:10px;padding:16px;margin:14px 0}.sum p{font-size:21px;font-weight:800;line-height:1.2;margin:0}.sum dl{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:0}.sum dt{color:#cfdcff}
+.bars{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;height:170px;position:relative;border-bottom:2px solid var(--ink);margin-top:20px}.bars button{border:0;padding:0;min-height:0;flex-direction:column;justify-content:flex-end;font-size:13px;height:100%}.bars i{display:block;width:100%;background:var(--sea);border-radius:3px 3px 0 0}.bars .ok i{background:var(--pink)}.bars hr{position:absolute;inset:auto 0;margin:0;border:0;border-top:2px dashed var(--ink);pointer-events:none}
+.x{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;text-align:center;font-size:13px}
+.li{border-top:1px solid var(--rule);padding:12px 0}.li b{float:right;font-size:18px}.msg{padding:16px;border:1px dashed var(--soft);border-radius:8px}
+summary{justify-content:space-between;gap:12px;list-style:none}summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:22px;line-height:1;color:var(--pink)}details[open]>summary::after{content:"\2212"}
+dialog{width:100%;max-width:760px;height:100%;max-height:100%;margin:auto;border:0;padding:0 16px calc(24px + env(safe-area-inset-bottom,0px));background:var(--bg);color:var(--ink)}dialog::backdrop{background:#0c1630b3}.dh{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:calc(12px + env(safe-area-inset-top,0px)) 0 12px}.dh h2{margin:0}dialog details{border-top:1px solid var(--rule)}dialog details p{padding-bottom:4px}body:has(dialog[open])::before{display:none}
+summary{font-weight:700;min-height:46px;display:flex;align-items:center;cursor:pointer}[hidden]{display:none!important}
+</style></head><body>
+<header><div><h1>Projet Costa</h1><p id="etat">Chargement…</p></div></header>
+<main>
+<section id="v-biens">
+<div class="stackg"><div class="row" id="f-stat"></div>
+<div class="g2"><label for="f-genre">Type<select id="f-genre"><option value="">Tous les types</option><option value="hebergement">Hôtels et hostals</option><option value="immeuble">Immeubles</option><option value="bail">Baux et traspasos</option></select></label>
+<label for="f-zone">Ville<select id="f-zone"><option value="">Toutes</option></select></label></div>
+<label for="f-tri">Trier par<select id="f-tri"><option value="rend">Meilleur rendement</option><option value="date">Plus récent</option><option value="prix">Prix le plus bas</option></select></label></div>
+<p id="compte" class="soft" style="margin:14px 0"></p><div id="liste"></div><button id="plus" hidden style="width:100%">Voir plus de biens</button>
+</section>
+<section id="v-simuler" hidden>
+<label for="s-bien">Bien simulé<select id="s-bien"></select></label>
+<div class="sum" aria-live="polite"><p id="phrase"></p><dl id="nums"></dl></div>
+<div class="stackg">
+<label for="s-prix">Prix négocié <output id="o-prix"></output><input type="range" id="s-prix" min="40" max="100"></label>
+<label for="s-adr">Prix par nuit, hors TVA <output id="o-adr"></output><input type="range" id="s-adr" min="40" max="180"></label>
+<label for="s-occ">Remplissage sur l'année <output id="o-occ"></output><input type="range" id="s-occ" min="40" max="95"></label>
+<div class="row" id="presets"></div>
+<div class="g2"><label for="s-ask">Prix demandé (€)<input type="number" id="s-ask" min="0" step="10000" inputmode="numeric"></label><label for="s-r">Logements à louer<input type="number" id="s-r" min="1" max="60" inputmode="numeric"></label><label for="s-works">Travaux par logement (€)<input type="number" id="s-works" min="0" step="1000" inputmode="numeric"></label><label for="s-miss">Salles de bain à créer<input type="number" id="s-miss" min="0" max="60" inputmode="numeric"></label></div></div>
+<h2 style="margin-top:26px" id="t-bars"></h2><div class="bars" id="bars"></div><div class="x" id="x"></div>
+</section>
+<section id="v-villes" hidden><h2>Prix cible par ville</h2><p class="soft">Prix maximum par chambre pour atteindre l'objectif avec un hôtel existant. Les prix par nuit et remplissages sont des hypothèses : remplacez-les dès que vous avez de vrais chiffres.</p><div id="villes"></div></section>
+<section id="v-reglages" hidden>
+<h2>Vos objectifs</h2><p class="soft">Chaque changement recalcule tout de suite la liste, les prix cibles et le simulateur. Budget à 0 : pas de limite.</p><div class="g2" id="cles"></div><details><summary>Tous les coûts</summary><div class="g2" id="couts"></div></details><p class="row" style="margin-top:12px"><button id="defaut">Remettre les valeurs de départ</button><span id="c-msg" role="status" class="small"></span></p>
+<h2 style="margin-top:30px">Notifications</h2><p id="p-etat" class="soft"></p><p><button id="p-on" class="pri">Activer sur ce téléphone</button></p><div id="p-bloc" hidden><label for="p-code">Code de ce téléphone, à coller une fois dans GitHub<textarea id="p-code" rows="3" readonly></textarea></label><p class="row" style="margin-top:10px"><button id="p-copier">Copier le code</button><span id="p-msg" role="status" class="small"></span></p></div>
+<h2 style="margin-top:30px">Ajouter un bien vu ailleurs</h2><p class="soft">Pour Idealista, Fotocasa ou Milanuncios, que le robot ne peut pas lire.</p>
+<form id="add" class="stackg"><label for="a-nom">Nom<input id="a-nom" required maxlength="80"></label><div class="g2"><label for="a-zone">Ville<select id="a-zone"></select></label><label for="a-prix">Prix (€)<input id="a-prix" type="number" min="1" required inputmode="numeric"></label><label for="a-ch">Chambres<input id="a-ch" type="number" min="1" inputmode="numeric"></label><label for="a-sdb">Salles de bain<input id="a-sdb" type="number" min="0" inputmode="numeric"></label><label for="a-genre">Type<select id="a-genre"><option value="hebergement">Hôtel ou hostal</option><option value="immeuble">Immeuble</option></select></label><label for="a-lic">Licence<select id="a-lic"><option value="inconnue">Inconnue</option><option value="annoncee">Annoncée</option><option value="encours">En cours</option><option value="sans">Sans</option></select></label></div><label for="a-url">Lien<input id="a-url" type="url" placeholder="https://"></label><button class="pri">Ajouter ce bien</button><p id="a-msg" role="status" class="small" style="margin:0"></p></form>
+<h2 style="margin-top:30px">Sauvegarde</h2><p class="soft">Vos statuts et commentaires restent sur ce téléphone. Copiez ce texte pour les garder ailleurs ou les envoyer.</p><label for="sauv">Texte de sauvegarde<textarea id="sauv" rows="3"></textarea></label><p class="row" style="margin-top:10px"><button id="copier">Copier ma sauvegarde</button><button id="restaurer">Restaurer ce texte</button><span id="s-msg" role="status" class="small"></span></p>
+<h2 style="margin-top:30px">Sites surveillés</h2><div id="sites"></div>
+<p class="soft small" style="margin-top:18px">Outil de tri, pas un conseil en investissement. Le robot peut mal lire une annonce : vérifiez toujours la fiche, puis la licence et l'urbanisme avec un avocat espagnol.</p>
+</section></main>
+<nav id="nav"><button data-v="biens">Biens</button><button data-v="simuler">Simuler</button><button data-v="villes">Villes</button><button data-v="reglages">Paramètres</button><button id="b-aide" aria-haspopup="dialog"><b aria-hidden="true">?</b> Aide</button></nav>
+<dialog id="aide" aria-labelledby="t-aide"><div class="dh"><h2 id="t-aide">Aide</h2><button id="x-aide" class="pri">Fermer</button></div>
+<details data-a="biens"><summary>Comment trier les biens ?</summary><p>Chaque matin, l'application ajoute les biens trouvés sur les sites surveillés. Pour chacun, choisissez un statut : À trier, Intéressé, Visité ou Rejeté. Un bien rejeté disparaît de « En cours », mais reste dans « Rejeté ». Le commentaire s'enregistre tout seul.</p></details>
+<details data-a="biens"><summary>Que veut dire « Rendement estimé » ?</summary><p>C'est ce que le bien rapporte en un an, divisé par ce qu'il coûte au total : prix, frais d'achat et travaux. Exemple : 80 000 € de bénéfice pour 1 000 000 € dépensés, cela fait 8 %. Le calcul s'arrête avant les impôts et le crédit.</p></details>
+<details data-a="biens"><summary>Que veulent dire « Prix cible » et « Remise à obtenir » ?</summary><p>Le prix cible est le prix maximum à payer pour atteindre le rendement que vous visez. La remise est la baisse à négocier par rapport au prix demandé.</p></details>
+<details data-a="biens"><summary>Que veulent dire les étiquettes roses ?</summary><p>Ce sont des points à vérifier avant d'aller plus loin : licence inconnue, distance non indiquée, salles de bain à créer, projet à construire. Une étiquette n'est pas un refus : l'annonce ne donne souvent pas l'information.</p><p>« Rendement si transformable » concerne un immeuble qui n'est pas un hôtel. Le chiffre n'est valable que si la mairie autorise la transformation, et le nombre de logements est souvent estimé selon la surface.</p><p>Un « traspaso » est l'achat d'une activité avec un loyer à payer : vous n'achetez pas les murs. L'application ne calcule donc pas son rendement.</p></details>
+<details data-a="simuler"><summary>Comment utiliser le simulateur ?</summary><p>Dans la liste, touchez « Simuler » sur un bien. Bougez ensuite les curseurs : prix négocié, prix par nuit, remplissage. Le résultat change tout de suite. Les barres montrent le rendement selon la remise ; celles en rose atteignent votre objectif, marqué par la ligne en pointillés.</p><p>Ces essais ne modifient pas la liste.</p></details>
+<details data-a="villes"><summary>À quoi sert l'onglet Villes ?</summary><p>Il donne le prix maximum par chambre dans chaque ville pour atteindre votre objectif. Si vous connaissez de vrais prix par nuit ou remplissages, modifiez-les ici : toute l'application se recalcule.</p></details>
+<details data-a="reglages"><summary>Comment changer les 8 % ?</summary><p>Dans Paramètres, tout en haut, modifiez « Rendement visé ». Vous pouvez aussi y indiquer un budget : les biens qui le dépassent auront une étiquette rose. Le bouton « Remettre les valeurs de départ » annule vos changements, y compris ceux des villes.</p></details>
+<details data-a="reglages"><summary>Comment recevoir les notifications ?</summary><p>Dans Paramètres, touchez « Activer sur ce téléphone » et acceptez. Le code affiché se colle une seule fois dans GitHub. Vous recevez ensuite un message seulement s'il y a un nouveau bien, une baisse de prix ou une panne.</p></details>
+<details data-a="reglages"><summary>Comment ajouter un bien vu sur Idealista ?</summary><p>Dans Paramètres, remplissez « Ajouter un bien vu ailleurs ». Il apparaît dans la liste avec les mêmes calculs.</p></details>
+<details data-a="reglages"><summary>Mes notes peuvent-elles se perdre ?</summary><p>Elles sont seulement sur ce téléphone. Si vous supprimez l'application ou changez de téléphone, elles disparaissent. Pensez à copier votre sauvegarde dans Paramètres de temps en temps.</p></details>
+<details><summary>Puis-je me fier aux chiffres ?</summary><p>Ils servent à choisir quels biens regarder, pas à décider d'un achat. L'application peut mal lire une annonce, et les prix par nuit sont des hypothèses. Vérifiez toujours l'annonce, les vrais comptes du vendeur, puis la licence avec un avocat.</p></details>
+</dialog>
+<script type="module" src="app.js"></script></body></html>
