@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T10:42:02.220Z",
+ "maj": "2026-12-30T10:56:30.056Z",
  "suivies": [
   "estepona",
   "benahavis",
@@ -12,7 +12,7 @@
   "malaga"
  ],
  "notif": {
-  "ok": 0,
+  "ok": 2,
   "perdus": 0
  },
  "sites": {
@@ -23,7 +23,7 @@
    "retenus": 0,
    "ecartes": {},
    "erreur": "aucune annonce lue (dernière page : 0 caractères, titre « absent »)",
-   "panne": 1
+   "panne": 2
   },
   "habitaclia": {
    "nom": "Habitaclia",
@@ -75,7 +75,7 @@
   "negocios": {
    "nom": "Negociosenventa",
    "date": "2026-12-30",
-   "vues": 110,
+   "vues": 111,
    "retenus": 0,
    "ecartes": {
     "annonce trop ancienne": 1
