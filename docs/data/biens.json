@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T10:56:30.056Z",
+ "maj": "2026-12-31T07:33:45.693Z",
  "suivies": [
   "estepona",
   "benahavis",
@@ -18,21 +18,21 @@
  "sites": {
   "thinkspain": {
    "nom": "thinkSPAIN",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "vues": 0,
    "retenus": 0,
    "ecartes": {},
    "erreur": "aucune annonce lue (dernière page : 0 caractères, titre « absent »)",
-   "panne": 2
+   "panne": 3
   },
   "habitaclia": {
    "nom": "Habitaclia",
-   "date": "2026-12-30",
-   "vues": 309,
-   "retenus": 108,
+   "date": "2026-12-31",
+   "vues": 310,
+   "retenus": 109,
    "ecartes": {
-    "trop petit": 34,
     "hors budget": 65,
+    "trop petit": 33,
     "trop grand": 20
    },
    "erreur": null,
@@ -40,12 +40,12 @@
   },
   "pisos": {
    "nom": "Pisos.com",
-   "date": "2026-12-30",
-   "vues": 228,
-   "retenus": 120,
+   "date": "2026-12-31",
+   "vues": 230,
+   "retenus": 121,
    "ecartes": {
     "trop petit": 36,
-    "hors budget": 48,
+    "hors budget": 49,
     "trop grand": 19,
     "prix absent": 5
    },
@@ -54,7 +54,7 @@
   },
   "oi": {
    "nom": "Oi Real Estate",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "vues": 63,
    "retenus": 3,
    "ecartes": {
@@ -65,7 +65,7 @@
   },
   "traspasobar": {
    "nom": "Traspasobar",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "vues": 1,
    "retenus": 1,
    "ecartes": {},
@@ -74,8 +74,8 @@
   },
   "negocios": {
    "nom": "Negociosenventa",
-   "date": "2026-12-30",
-   "vues": 111,
+   "date": "2026-12-31",
+   "vues": 112,
    "retenus": 0,
    "ecartes": {
     "annonce trop ancienne": 1
@@ -101,10 +101,10 @@
    "projet": false,
    "bail": false,
    "version": 4,
-   "lu": "2026-12-30",
+   "lu": "2026-12-31",
    "nom": "Hôtel ou hostal, 10 chambres, Marbella",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -134,7 +134,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 13 chambres, Ronda",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -164,7 +164,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 8 chambres, Casares",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -193,7 +193,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 8 chambres, Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -223,7 +223,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 14 chambres, Pizarra",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -259,7 +259,7 @@
    "lu": "2026-12-30",
    "nom": "Appartements touristiques, 7 logements, Benalmádena",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -288,7 +288,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 13 chambres, Estepona",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -324,7 +324,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 13 chambres, Fuengirola",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -360,7 +360,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 233 m², Estepona",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -390,7 +390,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 7 chambres, Macharaviaya",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -431,7 +431,7 @@
    "lu": "2026-12-30",
    "nom": "Appartements touristiques, 9 logements, Mijas",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -468,7 +468,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 14 chambres, Almogía",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -497,7 +497,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 9 chambres, Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -703,7 +703,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 8 chambres, Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -732,7 +732,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 214 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -768,7 +768,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 12 chambres, Torremolinos",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -798,7 +798,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 8 chambres, Ronda",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -845,7 +845,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 12 chambres, Ronda",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -886,7 +886,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 7 chambres, Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -923,7 +923,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 7 chambres, Casarabonela",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -953,7 +953,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 12 chambres, Alhaurín de la Torre",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -1005,7 +1005,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 9 chambres, Torrox",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -1034,7 +1034,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 10 chambres, Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -1064,7 +1064,7 @@
    "lu": "2026-12-30",
    "nom": "Appartements touristiques, 5 logements, Guaro",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -1093,7 +1093,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 8 chambres, Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -1134,7 +1134,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 5 chambres, Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -1171,7 +1171,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 5 chambres, Ronda",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -1200,7 +1200,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 5 chambres, Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -1241,7 +1241,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 248 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -1278,7 +1278,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 8 chambres, Cártama",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -1315,7 +1315,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 11 chambres, Villanueva de Algaidas",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -1356,7 +1356,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 8 chambres, Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -1382,10 +1382,10 @@
    "projet": false,
    "bail": false,
    "version": 4,
-   "lu": "2026-12-30",
+   "lu": "2026-12-31",
    "nom": "Immeuble, 10 chambres, Fuengirola",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -1415,7 +1415,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 12 chambres, Torrox",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -1444,7 +1444,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 250 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -1474,7 +1474,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 11 chambres, Ronda",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -1504,7 +1504,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 18 chambres, Ronda",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -1534,7 +1534,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 14 chambres, Montejaque",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2132,7 +2132,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 7 chambres, Vélez-Málaga",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2168,7 +2168,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 224 m², Marbella",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2205,7 +2205,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 600 m², Vélez-Málaga",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2234,7 +2234,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 7 chambres, Torremolinos",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2275,7 +2275,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 189 m², San Pedro de Alcántara",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2311,7 +2311,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 352 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2352,7 +2352,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 570 m², Fuengirola",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2381,7 +2381,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 220 m², Torremolinos",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2410,7 +2410,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 12 chambres, Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2446,7 +2446,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 11 chambres, San Pedro de Alcántara",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2476,7 +2476,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 6 chambres, Álora",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2506,7 +2506,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 7 chambres, Comares",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2535,7 +2535,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 6 chambres, Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2564,7 +2564,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 6 chambres, Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2593,7 +2593,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 7 chambres, Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2622,7 +2622,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 195 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2651,7 +2651,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 240 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2688,7 +2688,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 5 chambres, Villanueva del Trabuco",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2724,7 +2724,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 6 chambres, Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2753,7 +2753,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 447 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2791,10 +2791,10 @@
    "projet": true,
    "bail": false,
    "version": 4,
-   "lu": "2026-12-30",
+   "lu": "2026-12-31",
    "nom": "Hôtel ou hostal, 240 m², San Pedro de Alcántara",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2824,7 +2824,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 18 chambres, Alcaucín",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2854,7 +2854,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 636 m², Antequera",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2884,7 +2884,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 7 chambres, Ronda",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2913,7 +2913,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 11 chambres, Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2942,7 +2942,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 185 m², Marbella",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -2971,7 +2971,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 20 chambres, Torremolinos",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3000,7 +3000,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 600 m², San Pedro de Alcántara",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3030,7 +3030,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 5 chambres, Júzcar",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3059,7 +3059,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 8 chambres, Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3089,7 +3089,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 300 m², Nerja",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3119,7 +3119,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 12 chambres, Tolox",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3149,7 +3149,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 450 m², Nerja",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3178,7 +3178,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 5 chambres, San Pedro de Alcántara",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3661,7 +3661,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 304 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3690,7 +3690,7 @@
    "lu": "2026-12-30",
    "nom": "Appartements touristiques, 7 logements, Torremolinos",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3719,7 +3719,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 500 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3749,7 +3749,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 528 m², Casabermeja",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3790,7 +3790,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 520 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3826,7 +3826,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 220 m², Marbella",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3855,7 +3855,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 421 m², Marbella",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3897,7 +3897,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 5 chambres, Alameda",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3927,7 +3927,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 14 chambres, Manilva",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3956,7 +3956,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 304 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -3985,7 +3985,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 222 m², Torremolinos",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4021,7 +4021,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 216 m², Torremolinos",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4063,7 +4063,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 308 m², Alhaurín de la Torre",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4100,7 +4100,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 700 m², Coín",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4136,7 +4136,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 527 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4177,7 +4177,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 500 m², Fuengirola",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4206,7 +4206,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 412 m², Torremolinos",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4235,7 +4235,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 220 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4271,7 +4271,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 6 chambres, Marbella",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4300,7 +4300,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 315 m², Fuengirola",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4329,7 +4329,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 190 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4365,7 +4365,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 463 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4406,7 +4406,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 196 m², Torremolinos",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4442,7 +4442,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 254 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4471,7 +4471,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 600 m², Mijas",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4500,7 +4500,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 176 m², Marbella",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4537,7 +4537,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 376 m², Algarrobo",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4573,7 +4573,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 250 m², Estepona",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4610,7 +4610,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 596 m², Nerja",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4640,7 +4640,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 276 m², Nerja",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4669,7 +4669,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 265 m², Mijas",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4698,7 +4698,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 516 m², Estepona",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4727,7 +4727,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 418 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4756,7 +4756,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 330 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4786,7 +4786,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 786 m², Viñuela",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4815,7 +4815,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 217 m², Fuengirola",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4844,7 +4844,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, 800 m², Torremolinos",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4873,7 +4873,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 280 m², Torremolinos",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4902,7 +4902,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 202 m², Fuengirola",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4931,7 +4931,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 185 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4960,7 +4960,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 387 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -4989,7 +4989,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 531 m², San Pedro de Alcántara",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5025,7 +5025,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 535 m², Fuengirola",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5054,7 +5054,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 458 m², Mijas",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5084,7 +5084,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 646 m², Cártama",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5113,7 +5113,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 544 m², Benalmádena",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5142,7 +5142,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 257 m², Benalmádena",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5198,10 +5198,10 @@
    "projet": false,
    "bail": true,
    "version": 4,
-   "lu": "2026-12-30",
+   "lu": "2026-12-31",
    "nom": "Hôtel ou hostal, Marbella",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5231,7 +5231,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 350 m², Humilladero",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5261,7 +5261,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 400 m², Nerja",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5290,7 +5290,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 540 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5327,7 +5327,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 394 m², Casabermeja",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5363,7 +5363,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 612 m², Torremolinos",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5392,7 +5392,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 215 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5428,7 +5428,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 250 m², San Pedro de Alcántara",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5464,7 +5464,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 500 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5500,7 +5500,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 426 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5546,7 +5546,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 600 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5582,7 +5582,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 400 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5611,7 +5611,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 500 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5647,7 +5647,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 702 m², Marbella",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5676,7 +5676,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 230 m², Mijas",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5705,7 +5705,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 500 m², Estepona",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5742,7 +5742,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 326 m², Alozaina",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5771,7 +5771,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 388 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5807,7 +5807,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 208 m², Mijas",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5843,7 +5843,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 428 m², Fuengirola",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5873,7 +5873,7 @@
    "lu": "2026-12-30",
    "nom": "Hôtel ou hostal, Tolox",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5902,7 +5902,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 440 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5931,7 +5931,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 186 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5960,7 +5960,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 390 m², Mijas",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -5989,7 +5989,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 350 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6025,7 +6025,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 467 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6055,7 +6055,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 486 m², Vélez-Málaga",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6085,7 +6085,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 718 m², Benaoján",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6121,7 +6121,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 550 m², Benahavís",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6150,7 +6150,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 469 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6179,7 +6179,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 269 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6208,7 +6208,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 350 m², Torremolinos",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6238,7 +6238,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 256 m², Arriate",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6268,7 +6268,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 539 m², Cómpeta",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6298,7 +6298,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 350 m², Valle de Abdalajís",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6327,7 +6327,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 250 m², Marbella",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6357,7 +6357,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 208 m², Torrox",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6387,7 +6387,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 440 m², Guaro",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6416,7 +6416,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 449 m², Mijas",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6445,7 +6445,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 428 m², Fuengirola",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6453,6 +6453,13 @@
      "2026-12-30",
      1050000
     ]
+   ],
+   "aussi": [
+    {
+     "id": "habitaclia-d567206a-6acb-4e75-be83-570e13bd0252",
+     "site": "Habitaclia",
+     "url": "https://www.habitaclia.com/comprar/inversion/puerto-deportivo/fuengirola/d567206a-6acb-4e75-be83-570e13bd0252/d"
+    }
    ]
   },
   {
@@ -6474,7 +6481,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 447 m², Málaga ville",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6504,7 +6511,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 786 m², Viñuela",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6534,7 +6541,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 545 m², Ronda",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6563,7 +6570,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 612 m², Torremolinos",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6592,7 +6599,7 @@
    "lu": "2026-12-30",
    "nom": "Immeuble, 700 m², Benahavís",
    "premier": "2026-12-30",
-   "dernier": "2026-12-30",
+   "dernier": "2026-12-31",
    "absent": 0,
    "actif": true,
    "histo": [
@@ -6629,6 +6636,35 @@
     [
      "2026-12-30",
      750000
+    ]
+   ]
+  },
+  {
+   "id": "pisos-70062806474",
+   "site": "Pisos.com",
+   "url": "https://www.pisos.com/comprar/edificio-casco_antiguo_barrio-70062806474_100500/",
+   "zone": "marbella",
+   "prix": 1200000,
+   "ch": null,
+   "unites": null,
+   "sdb": null,
+   "m2": 200,
+   "licence": "inconnue",
+   "marche": "oui",
+   "genre": "immeuble",
+   "projet": false,
+   "bail": false,
+   "version": 4,
+   "lu": "2026-12-31",
+   "nom": "Immeuble, 200 m², Marbella",
+   "premier": "2026-12-31",
+   "dernier": "2026-12-31",
+   "absent": 0,
+   "actif": true,
+   "histo": [
+    [
+     "2026-12-31",
+     1200000
     ]
    ]
   }
